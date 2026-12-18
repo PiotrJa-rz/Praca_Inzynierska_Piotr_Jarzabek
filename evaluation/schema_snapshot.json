@@ -1,0 +1,323 @@
+{
+ "nodes": [
+  {
+   "label": "Address",
+   "properties": {
+    "geometry": [
+     "STRING"
+    ],
+    "gmina_teryt": [
+     "STRING"
+    ],
+    "id": [
+     "STRING"
+    ],
+    "label": [
+     "STRING"
+    ],
+    "locality": [
+     "STRING"
+    ],
+    "location": [
+     "POINT"
+    ],
+    "number": [
+     "STRING"
+    ],
+    "postal_code": [
+     "STRING"
+    ],
+    "simc": [
+     "STRING"
+    ],
+    "street": [
+     "STRING"
+    ],
+    "ulic": [
+     "STRING"
+    ]
+   }
+  },
+  {
+   "label": "Area",
+   "properties": {
+    "code": [
+     "STRING"
+    ],
+    "id": [
+     "INTEGER"
+    ],
+    "level": [
+     "STRING"
+    ],
+    "name": [
+     "STRING"
+    ]
+   }
+  },
+  {
+   "label": "Building",
+   "properties": {
+    "address": [
+     "STRING"
+    ],
+    "floors": [
+     "INTEGER"
+    ],
+    "fobud": [
+     "STRING"
+    ],
+    "fsbud": [
+     "STRING"
+    ],
+    "geometry": [
+     "STRING"
+    ],
+    "id": [
+     "INTEGER",
+     "STRING"
+    ],
+    "location": [
+     "POINT"
+    ],
+    "pfbud": [
+     "STRING"
+    ]
+   }
+  },
+  {
+   "label": "PointObject",
+   "properties": {
+    "INFORMACJADODATKOWA": [
+     "STRING"
+    ],
+    "INFO_DODAT": [
+     "FLOAT"
+    ],
+    "KATEGORIAISTNIENIA": [
+     "STRING"
+    ],
+    "KAT_ISTNIE": [
+     "STRING"
+    ],
+    "KOD10K": [
+     "STRING"
+    ],
+    "KODKARTO10K": [
+     "STRING"
+    ],
+    "LOKALNYID": [
+     "STRING"
+    ],
+    "OZNACZENIEZMIANY": [
+     "STRING"
+    ],
+    "OZNA_ZMIAN": [
+     "STRING"
+    ],
+    "POCZATEKWERSJIOBIEKTU": [
+     "DATETIME"
+    ],
+    "POCZ_WERSJ": [
+     "STRING"
+    ],
+    "PRZESTRZENNAZW": [
+     "STRING"
+    ],
+    "PRZES_NAZW": [
+     "STRING"
+    ],
+    "RODZAJ": [
+     "STRING"
+    ],
+    "SKROTKARTOGRAFICZNY": [
+     "STRING"
+    ],
+    "SKROT_KART": [
+     "FLOAT"
+    ],
+    "TERYT": [
+     "STRING"
+    ],
+    "UWAGI": [
+     "STRING"
+    ],
+    "WERSJA": [
+     "DATETIME",
+     "STRING"
+    ],
+    "WYSOKOSC": [
+     "FLOAT"
+    ],
+    "ZRODLODANYCHGEOMETRYCZNYCH": [
+     "STRING"
+    ],
+    "ZRO_DANYCH": [
+     "STRING"
+    ],
+    "geometry": [
+     "STRING"
+    ],
+    "id": [
+     "INTEGER",
+     "STRING"
+    ],
+    "lat": [
+     "FLOAT"
+    ],
+    "location": [
+     "POINT"
+    ],
+    "lon": [
+     "FLOAT"
+    ],
+    "name": [
+     "STRING"
+    ],
+    "wkt": [
+     "STRING"
+    ]
+   }
+  },
+  {
+   "label": "Road",
+   "properties": {
+    "INFORMACJADODATKOWA": [
+     "STRING"
+    ],
+    "KATEGORIAISTNIENIA": [
+     "STRING"
+    ],
+    "KATEGORIAZARZADZANIA": [
+     "STRING"
+    ],
+    "KLASADROGI": [
+     "STRING"
+    ],
+    "LICZBAJEZDNIDROGI": [
+     "FLOAT"
+    ],
+    "MATERIALNAWIERZCHNI": [
+     "STRING"
+    ],
+    "NAZWADROGI": [
+     "STRING"
+    ],
+    "NUMERDROGI": [
+     "STRING"
+    ],
+    "OZNACZENIEZMIANY": [
+     "STRING"
+    ],
+    "POCZATEKWERSJIOBIEKTU": [
+     "DATETIME"
+    ],
+    "POLOZENIE": [
+     "STRING"
+    ],
+    "PRZESTRZENNAZW": [
+     "STRING"
+    ],
+    "SZEROKOSCNAWIERZCHNI": [
+     "FLOAT"
+    ],
+    "UWAGI": [
+     "STRING"
+    ],
+    "WERSJA": [
+     "DATETIME"
+    ],
+    "ZRODLODANYCHGEOMETRYCZNYCH": [
+     "STRING"
+    ],
+    "bbox_max": [
+     "POINT"
+    ],
+    "bbox_min": [
+     "POINT"
+    ],
+    "geometry": [
+     "STRING"
+    ],
+    "id": [
+     "STRING"
+    ],
+    "location": [
+     "POINT"
+    ],
+    "source_class": [
+     "STRING"
+    ],
+    "vertices": [
+     "LIST<POINT>"
+    ]
+   }
+  },
+  {
+   "label": "Street",
+   "properties": {
+    "bbox_max": [
+     "POINT"
+    ],
+    "bbox_min": [
+     "POINT"
+    ],
+    "geometry": [
+     "STRING"
+    ],
+    "gmina_teryt": [
+     "STRING"
+    ],
+    "id": [
+     "STRING"
+    ],
+    "locality": [
+     "STRING"
+    ],
+    "location": [
+     "POINT"
+    ],
+    "name": [
+     "STRING"
+    ],
+    "simc": [
+     "STRING"
+    ],
+    "street_type": [
+     "STRING"
+    ],
+    "ulic": [
+     "STRING"
+    ],
+    "vertices": [
+     "LIST<POINT>"
+    ]
+   }
+  }
+ ],
+ "relationships": [
+  {
+   "type": "HAS_ADDRESS",
+   "from": [
+    "Building"
+   ],
+   "to": [
+    "Address"
+   ]
+  },
+  {
+   "type": "WITHIN",
+   "from": [
+    "Address",
+    "Area",
+    "Building",
+    "PointObject",
+    "Road",
+    "Street"
+   ],
+   "to": [
+    "Area"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2386 @@
+{
+ "meta": {
+  "model": "llama3.1:8b",
+  "repeat": 5,
+  "started": "2026-11-22T17:44:45"
+ },
+ "summary": {
+  "neo4j": {
+   "all": {
+    "n": 95,
+    "mean_s": 0.11361373052633625,
+    "median_s": 0.016155999997863546,
+    "p95_s": 0.1130760999985796,
+    "max_s": 8.459491499997966
+   },
+   "server": {
+    "n": 95,
+    "mean_s": 0.10735789473684211,
+    "median_s": 0.011,
+    "p95_s": 0.093,
+    "max_s": 8.451
+   },
+   "categories": {
+    "budynki": {
+     "n": 12,
+     "mean_s": 0.037656891666908145,
+     "median_s": 0.024037950002821162,
+     "p95_s": 0.07436299999972107,
+     "max_s": 0.1676767999997537
+    },
+    "budowle": {
+     "n": 12,
+     "mean_s": 0.009318641666444213,
+     "median_s": 0.007717799999227282,
+     "p95_s": 0.01759400000082678,
+     "max_s": 0.018220099998870865
+    },
+    "drogi": {
+     "n": 13,
+     "mean_s": 0.018622423076941723,
+     "median_s": 0.01226670000323793,
+     "p95_s": 0.03082449999783421,
+     "max_s": 0.03528250000090338
+    },
+    "odleglosc_od_drogi": {
+     "n": 12,
+     "mean_s": 0.7549363999996785,
+     "median_s": 0.03800980000050913,
+     "p95_s": 0.1491109000016877,
+     "max_s": 8.459491499997966
+    },
+    "ulice_adresy": {
+     "n": 12,
+     "mean_s": 0.00700599166733203,
+     "median_s": 0.00360365000233287,
+     "p95_s": 0.014346200001455145,
+     "max_s": 0.018446699999913108
+    },
+    "statystyki": {
+     "n": 12,
+     "mean_s": 0.021577216667234705,
+     "median_s": 0.019377549999262556,
+     "p95_s": 0.04119830000126967,
+     "max_s": 0.05324620000101277
+    },
+    "kontynuacja": {
+     "n": 11,
+     "mean_s": 0.0182507363632877,
+     "median_s": 0.012856599998485763,
+     "p95_s": 0.030366200000571553,
+     "max_s": 0.050099000000045635
+    },
+    "odpornosc_jezykowa": {
+     "n": 11,
+     "mean_s": 0.03495573636312408,
+     "median_s": 0.028193599999212893,
+     "p95_s": 0.04341520000161836,
+     "max_s": 0.13732679999884567
+    }
+   }
+  },
+  "e2e": {
+   "all": {
+    "n": 108,
+    "mean_s": 1.7663910259260336,
+    "median_s": 1.6386502999994264,
+    "p95_s": 2.4855825000013283,
+    "max_s": 11.176614700001664
+   },
+   "stages": {
+    "model": 1.550239971296361,
+    "neo4j": 0.15692769814800325,
+    "cadastre": 0.052820257407499106,
+    "other": 0.0064030990741701784
+   },
+   "categories": {
+    "budynki": {
+     "n": 12,
+     "mean_s": 1.6924759333332986,
+     "median_s": 1.6238762499997392,
+     "p95_s": 2.0646330999989004,
+     "max_s": 2.1052569999992556
+    },
+    "budowle": {
+     "n": 12,
+     "mean_s": 1.5696019833333896,
+     "median_s": 1.601576600000044,
+     "p95_s": 1.7846399000009114,
+     "max_s": 1.8503459999992629
+    },
+    "drogi": {
+     "n": 13,
+     "mean_s": 1.7556451923082932,
+     "median_s": 1.7609376000000339,
+     "p95_s": 2.094202200001746,
+     "max_s": 2.355006100002356
+    },
+    "odleglosc_od_drogi": {
+     "n": 12,
+     "mean_s": 3.040204166667839,
+     "median_s": 2.376372850001644,
+     "p95_s": 2.732648100001825,
+     "max_s": 11.176614700001664
+    },
+    "ulice_adresy": {
+     "n": 12,
+     "mean_s": 1.8902051333331353,
+     "median_s": 1.8853010499988159,
+     "p95_s": 2.445812999998452,
+     "max_s": 2.4855825000013283
+    },
+    "dzialki": {
+     "n": 12,
+     "mean_s": 1.017462458332678,
+     "median_s": 0.9787501499977225,
+     "p95_s": 1.441548700000567,
+     "max_s": 1.5044634000005317
+    },
+    "statystyki": {
+     "n": 12,
+     "mean_s": 1.4801869333335465,
+     "median_s": 1.5241206499995315,
+     "p95_s": 1.6844018999981927,
+     "max_s": 2.0484341000010318
+    },
+    "kontynuacja": {
+     "n": 11,
+     "mean_s": 1.7390642818182558,
+     "median_s": 1.6852587000030326,
+     "p95_s": 2.27781849999883,
+     "max_s": 2.84534640000129
+    },
+    "odpornosc_jezykowa": {
+     "n": 12,
+     "mean_s": 1.71129140833303,
+     "median_s": 1.6090627000012319,
+     "p95_s": 2.014938100001018,
+     "max_s": 2.354490199999418
+    }
+   },
+   "errors": 0
+  },
+  "cold_start": {
+   "llama3.1:8b": {
+    "n": 3,
+    "mean_s": 3.0131953,
+    "median_s": 3.0057294,
+    "p95_s": 3.0397406,
+    "max_s": 3.0397406
+   },
+   "qwen3.5:9b": {
+    "n": 3,
+    "mean_s": 5.351098299999999,
+    "median_s": 5.0234231,
+    "p95_s": 6.0097796,
+    "max_s": 6.0097796
+   }
+  }
+ },
+ "neo4j": [
+  {
+   "id": "B01",
+   "category": "budynki",
+   "query": "Znajdź budynki mieszkalne w powiecie zambrowskim",
+   "rows": 1000,
+   "client_s": 0.03755280000041239,
+   "server_s": 0.017
+  },
+  {
+   "id": "B02",
+   "category": "budynki",
+   "query": "Pokaż budynki przemysłowe w powiecie piotrkowskim",
+   "rows": 59,
+   "client_s": 0.024976800003059907,
+   "server_s": 0.02
+  },
+  {
+   "id": "B03",
+   "category": "budynki",
+   "query": "Znajdź budynki biurowe w województwie dolnośląskim",
+   "rows": 186,
+   "client_s": 0.023099100002582418,
+   "server_s": 0.02
+  },
+  {
+   "id": "B04",
+   "category": "budynki",
+   "query": "Znajdź budynki mające więcej niż 4 kondygnacje w powiecie zambrowskim",
+   "rows": 99,
+   "client_s": 0.03383450000183075,
+   "server_s": 0.03
+  },
+  {
+   "id": "B05",
+   "category": "budynki",
+   "query": "Znajdź budynki mieszkalne z co najmniej 5 piętrami w województwie mazowieckim",
+   "rows": 55,
+   "client_s": 0.017107699997723103,
+   "server_s": 0.01
+  },
+  {
+   "id": "B06",
+   "category": "budynki",
+   "query": "Pokaż budynki handlowo-usługowe w powiecie augustowskim",
+   "rows": 24,
+   "client_s": 0.016642300000967225,
+   "server_s": 0.011
+  },
+  {
+   "id": "B07",
+   "category": "budynki",
+   "query": "Znajdź budynki szpitali i opieki zdrowotnej",
+   "rows": 292,
+   "client_s": 0.1676767999997537,
+   "server_s": 0.164
+  },
+  {
+   "id": "B08",
+   "category": "budynki",
+   "query": "Znajdź budynki magazynowe w powiecie bolesławieckim",
+   "rows": 0,
+   "client_s": 0.006539699999848381,
+   "server_s": 0.001
+  },
+  {
+   "id": "B09",
+   "category": "budynki",
+   "query": "Znajdź budynki mające nie więcej niż 2 kondygnacje w powiecie kłodzkim",
+   "rows": 0,
+   "client_s": 0.005409699999290751,
+   "server_s": 0.002
+  },
+  {
+   "id": "B10",
+   "category": "budynki",
+   "query": "Pokaż budynki oświaty w powiecie zambrowskim",
+   "rows": 94,
+   "client_s": 0.07436299999972107,
+   "server_s": 0.07
+  },
+  {
+   "id": "B11",
+   "category": "budynki",
+   "query": "Znajdź budynki z dokładnie 3 piętrami w powiecie olsztyńskim",
+   "rows": 12,
+   "client_s": 0.007690799997362774,
+   "server_s": 0.002
+  },
+  {
+   "id": "B12",
+   "category": "budynki",
+   "query": "Znajdź budynki gospodarcze dla rolnictwa w powiecie zambrowskim",
+   "rows": 1000,
+   "client_s": 0.03698950000034529,
+   "server_s": 0.016
+  },
+  {
+   "id": "P01",
+   "category": "budowle",
+   "query": "Znajdź kominy w powiecie zambrowskim",
+   "rows": 12,
+   "client_s": 0.018220099998870865,
+   "server_s": 0.014
+  },
+  {
+   "id": "P02",
+   "category": "budowle",
+   "query": "Pokaż budowle techniczne w powiecie kłodzkim",
+   "rows": 121,
+   "client_s": 0.007653199998458149,
+   "server_s": 0.001
+  },
+  {
+   "id": "P03",
+   "category": "budowle",
+   "query": "Znajdź budowle techniczne wyższe niż 50 metrów",
+   "rows": 70,
+   "client_s": 0.00878500000180793,
+   "server_s": 0.003
+  },
+  {
+   "id": "P04",
+   "category": "budowle",
+   "query": "Znajdź wieże widokowe w województwie dolnośląskim",
+   "rows": 27,
+   "client_s": 0.010013699997216463,
+   "server_s": 0.006
+  },
+  {
+   "id": "P05",
+   "category": "budowle",
+   "query": "Znajdź maszty telekomunikacyjne",
+   "rows": 31,
+   "client_s": 0.005370199996832525,
+   "server_s": 0.002
+  },
+  {
+   "id": "P06",
+   "category": "budowle",
+   "query": "Pokaż wieże przeciwpożarowe",
+   "rows": 13,
+   "client_s": 0.006155900002340786,
+   "server_s": 0.002
+  },
+  {
+   "id": "P07",
+   "category": "budowle",
+   "query": "Znajdź kominy wyższe niż 40 m w powiecie zambrowskim",
+   "rows": 1,
+   "client_s": 0.016743399999540998,
+   "server_s": 0.014
+  },
+  {
+   "id": "P08",
+   "category": "budowle",
+   "query": "Znajdź słupy energetyczne w powiecie oleśnickim",
+   "rows": 0,
+   "client_s": 0.0038478999995277263,
+   "server_s": 0.001
+  },
+  {
+   "id": "P09",
+   "category": "budowle",
+   "query": "Pokaż budowle techniczne o wysokości co najmniej 100 metrów w województwie dolnośląskim",
+   "rows": 12,
+   "client_s": 0.007782399999996414,
+   "server_s": 0.004
+  },
+  {
+   "id": "P10",
+   "category": "budowle",
+   "query": "Znajdź wieże obserwacyjne w powiecie zambrowskim",
+   "rows": 1,
+   "client_s": 0.01759400000082678,
+   "server_s": 0.015
+  },
+  {
+   "id": "P11",
+   "category": "budowle",
+   "query": "Pokaż obiekty techniczne niższe niż 15 m w powiecie strzelińskim",
+   "rows": 26,
+   "client_s": 0.004105100000742823,
+   "server_s": 0.001
+  },
+  {
+   "id": "P12",
+   "category": "budowle",
+   "query": "Znajdź wieże szybów kopalnianych",
+   "rows": 36,
+   "client_s": 0.005552800001169089,
+   "server_s": 0.002
+  },
+  {
+   "id": "R01",
+   "category": "drogi",
+   "query": "Znajdź drogi krajowe w powiecie zambrowskim",
+   "rows": 338,
+   "client_s": 0.030182300000888063,
+   "server_s": 0.026
+  },
+  {
+   "id": "R02",
+   "category": "drogi",
+   "query": "Pokaż drogi wojewódzkie",
+   "rows": 59,
+   "client_s": 0.01045470000099158,
+   "server_s": 0.008
+  },
+  {
+   "id": "R03",
+   "category": "drogi",
+   "query": "Pokaż wszystkie drogi gruntowe",
+   "rows": 1000,
+   "client_s": 0.02707379999992554,
+   "server_s": 0.009
+  },
+  {
+   "id": "R04",
+   "category": "drogi",
+   "query": "Znajdź drogi asfaltowe w powiecie zambrowskim",
+   "rows": 1000,
+   "client_s": 0.03528250000090338,
+   "server_s": 0.018
+  },
+  {
+   "id": "R05",
+   "category": "drogi",
+   "query": "Pokaż drogę S8",
+   "rows": 101,
+   "client_s": 0.009668599999713479,
+   "server_s": 0.007
+  },
+  {
+   "id": "R06",
+   "category": "drogi",
+   "query": "Znajdź drogę krajową numer 63",
+   "rows": 183,
+   "client_s": 0.01226670000323793,
+   "server_s": 0.01
+  },
+  {
+   "id": "R07",
+   "category": "drogi",
+   "query": "Znajdź drogi ekspresowe",
+   "rows": 74,
+   "client_s": 0.010969599999953061,
+   "server_s": 0.008
+  },
+  {
+   "id": "R08",
+   "category": "drogi",
+   "query": "Pokaż drogi powiatowe o nawierzchni żwirowej",
+   "rows": 31,
+   "client_s": 0.011136099998111604,
+   "server_s": 0.009
+  },
+  {
+   "id": "R09",
+   "category": "drogi",
+   "query": "Znajdź drogi gminne w powiecie zambrowskim",
+   "rows": 1000,
+   "client_s": 0.03082449999783421,
+   "server_s": 0.018
+  },
+  {
+   "id": "R10",
+   "category": "drogi",
+   "query": "Pokaż drogę wojewódzką 679",
+   "rows": 58,
+   "client_s": 0.010819099999935133,
+   "server_s": 0.008
+  },
+  {
+   "id": "R11",
+   "category": "drogi",
+   "query": "Znajdź drogi wewnętrzne w powiecie zambrowskim",
+   "rows": 1000,
+   "client_s": 0.02887370000098599,
+   "server_s": 0.014
+  },
+  {
+   "id": "R12",
+   "category": "drogi",
+   "query": "Pokaż drogę 1993B",
+   "rows": 79,
+   "client_s": 0.009321800000179792,
+   "server_s": 0.007
+  },
+  {
+   "id": "R13",
+   "category": "drogi",
+   "query": "Znajdź drogi główne o nawierzchni bitumicznej",
+   "rows": 323,
+   "client_s": 0.015218099997582613,
+   "server_s": 0.011
+  },
+  {
+   "id": "N01",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki w odległości 200 m od drogi S8",
+   "rows": 531,
+   "client_s": 0.1130760999985796,
+   "server_s": 0.093
+  },
+  {
+   "id": "N02",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź kominy do 1 km od drogi 63",
+   "rows": 8,
+   "client_s": 0.012662199998885626,
+   "server_s": 0.01
+  },
+  {
+   "id": "N03",
+   "category": "odleglosc_od_drogi",
+   "query": "Pokaż budynki mieszkalne w odległości 50 metrów od drogi krajowej 63",
+   "rows": 238,
+   "client_s": 0.023457800001779106,
+   "server_s": 0.015
+  },
+  {
+   "id": "N04",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budowle techniczne w promieniu 2 km od drogi ekspresowej",
+   "rows": 57,
+   "client_s": 0.017818500000430504,
+   "server_s": 0.014
+  },
+  {
+   "id": "N05",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki przy drodze 66",
+   "rows": 347,
+   "client_s": 0.02041549999921699,
+   "server_s": 0.011
+  },
+  {
+   "id": "N06",
+   "category": "odleglosc_od_drogi",
+   "query": "Pokaż budynki przemysłowe w pobliżu drogi S8",
+   "rows": 3,
+   "client_s": 0.01420230000076117,
+   "server_s": 0.011
+  },
+  {
+   "id": "N07",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki w odległości 1,5 km od drogi wojewódzkiej 679",
+   "rows": 1000,
+   "client_s": 0.1491109000016877,
+   "server_s": 0.127
+  },
+  {
+   "id": "N08",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budowle techniczne wyższe niż 30 m w odległości 3 km od drogi S8",
+   "rows": 11,
+   "client_s": 0.01227909999943222,
+   "server_s": 0.01
+  },
+  {
+   "id": "N09",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki z więcej niż 2 kondygnacjami w odległości 300 m od drogi 63 w powiecie zambrowskim",
+   "rows": 407,
+   "client_s": 8.459491499997966,
+   "server_s": 8.451
+  },
+  {
+   "id": "N10",
+   "category": "odleglosc_od_drogi",
+   "query": "Pokaż kominy w pobliżu dróg gruntowych",
+   "rows": 5,
+   "client_s": 0.052561799999239156,
+   "server_s": 0.049
+  },
+  {
+   "id": "N11",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki do 250 m od drogi powiatowej 2025B",
+   "rows": 1000,
+   "client_s": 0.0629609999996319,
+   "server_s": 0.04
+  },
+  {
+   "id": "N12",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki handlowo-usługowe w odległości 500 m od drogi krajowej",
+   "rows": 290,
+   "client_s": 0.1212000999985321,
+   "server_s": 0.112
+  },
+  {
+   "id": "A01",
+   "category": "ulice_adresy",
+   "query": "Znajdź ulicę Ostrowską w Zambrowie",
+   "rows": 1,
+   "client_s": 0.003147999999782769,
+   "server_s": 0.0
+  },
+  {
+   "id": "A02",
+   "category": "ulice_adresy",
+   "query": "Pokaż adres Białostocka 49 w Zambrowie",
+   "rows": 1,
+   "client_s": 0.01354910000009113,
+   "server_s": 0.009
+  },
+  {
+   "id": "A03",
+   "category": "ulice_adresy",
+   "query": "Znajdź budynki przy ulicy Kościelnej w Zambrowie",
+   "rows": 10,
+   "client_s": 0.004687100001319777,
+   "server_s": 0.002
+  },
+  {
+   "id": "A04",
+   "category": "ulice_adresy",
+   "query": "Znajdź budynki w odległości 100 m od ulicy Mazowieckiej w Zambrowie",
+   "rows": 211,
+   "client_s": 0.018446699999913108,
+   "server_s": 0.01
+  },
+  {
+   "id": "A05",
+   "category": "ulice_adresy",
+   "query": "Znajdź budynki w odległości 200 m od adresu Ostrowska 22 w Zambrowie",
+   "rows": 111,
+   "client_s": 0.014346200001455145,
+   "server_s": 0.008
+  },
+  {
+   "id": "A06",
+   "category": "ulice_adresy",
+   "query": "Pokaż ulice w miejscowości Rutki-Kossaki",
+   "rows": 23,
+   "client_s": 0.0035629000012704637,
+   "server_s": 0.001
+  },
+  {
+   "id": "A07",
+   "category": "ulice_adresy",
+   "query": "Znajdź budynki mieszkalne przy ulicy Sadowej w Zambrowie",
+   "rows": 6,
+   "client_s": 0.003644400003395276,
+   "server_s": 0.002
+  },
+  {
+   "id": "A08",
+   "category": "ulice_adresy",
+   "query": "Znajdź kominy w odległości 500 m od ulicy Elektrycznej w Zambrowie",
+   "rows": 1,
+   "client_s": 0.0027479999989736825,
+   "server_s": 0.0
+  },
+  {
+   "id": "A09",
+   "category": "ulice_adresy",
+   "query": "Pokaż ulicę Henryka Sienkiewicza w Zambrowie",
+   "rows": 1,
+   "client_s": 0.003047599999263184,
+   "server_s": 0.001
+  },
+  {
+   "id": "A10",
+   "category": "ulice_adresy",
+   "query": "Znajdź ulice w Szumowie",
+   "rows": 13,
+   "client_s": 0.003053100001125131,
+   "server_s": 0.001
+  },
+  {
+   "id": "A11",
+   "category": "ulice_adresy",
+   "query": "Pokaż budynki przy ulicy Targowej",
+   "rows": 5,
+   "client_s": 0.003449800002272241,
+   "server_s": 0.001
+  },
+  {
+   "id": "A12",
+   "category": "ulice_adresy",
+   "query": "Znajdź adres Białostocka 26 w Zambrowie",
+   "rows": 1,
+   "client_s": 0.010388999999122461,
+   "server_s": 0.007
+  },
+  {
+   "id": "S01",
+   "category": "statystyki",
+   "query": "Ile jest budynków mieszkalnych w powiecie zambrowskim?",
+   "rows": 1,
+   "client_s": 0.05324620000101277,
+   "server_s": 0.05
+  },
+  {
+   "id": "S02",
+   "category": "statystyki",
+   "query": "Ile kominów jest w każdym powiecie województwa dolnośląskiego?",
+   "rows": 18,
+   "client_s": 0.007821300001523923,
+   "server_s": 0.005
+  },
+  {
+   "id": "S03",
+   "category": "statystyki",
+   "query": "Policz budowle techniczne według rodzaju w powiecie kłodzkim",
+   "rows": 4,
+   "client_s": 0.003776300000026822,
+   "server_s": 0.0
+  },
+  {
+   "id": "S04",
+   "category": "statystyki",
+   "query": "Jaka jest średnia wysokość kominów w powiecie zambrowskim?",
+   "rows": 1,
+   "client_s": 0.014583300002414035,
+   "server_s": 0.012
+  },
+  {
+   "id": "S05",
+   "category": "statystyki",
+   "query": "Jaka jest maksymalna liczba kondygnacji budynków w powiecie zambrowskim?",
+   "rows": 1,
+   "client_s": 0.01952089999758755,
+   "server_s": 0.017
+  },
+  {
+   "id": "S06",
+   "category": "statystyki",
+   "query": "Pokaż 5 najwyższych kominów w województwie dolnośląskim",
+   "rows": 5,
+   "client_s": 0.007106300003215438,
+   "server_s": 0.004
+  },
+  {
+   "id": "S07",
+   "category": "statystyki",
+   "query": "Jaki jest najniższy obiekt techniczny w powiecie zambrowskim?",
+   "rows": 1,
+   "client_s": 0.013576699999248376,
+   "server_s": 0.011
+  },
+  {
+   "id": "S08",
+   "category": "statystyki",
+   "query": "Ile jest dróg krajowych w powiecie zambrowskim?",
+   "rows": 1,
+   "client_s": 0.023029400002997136,
+   "server_s": 0.02
+  },
+  {
+   "id": "S09",
+   "category": "statystyki",
+   "query": "Ile dróg jest w powiecie zambrowskim według kategorii zarządzania?",
+   "rows": 6,
+   "client_s": 0.019234200000937562,
+   "server_s": 0.016
+  },
+  {
+   "id": "S10",
+   "category": "statystyki",
+   "query": "Ile budynków jest w każdym województwie?",
+   "rows": 16,
+   "client_s": 0.04119830000126967,
+   "server_s": 0.038
+  },
+  {
+   "id": "S11",
+   "category": "statystyki",
+   "query": "Ile budynków ma więcej niż 3 kondygnacje w powiecie zambrowskim?",
+   "rows": 1,
+   "client_s": 0.025611999997636303,
+   "server_s": 0.023
+  },
+  {
+   "id": "S12",
+   "category": "statystyki",
+   "query": "Pokaż 10 budynków z największą liczbą kondygnacji w powiecie zambrowskim",
+   "rows": 10,
+   "client_s": 0.03022169999894686,
+   "server_s": 0.026
+  },
+  {
+   "id": "K01",
+   "category": "kontynuacja",
+   "query": "a teraz tylko mieszkalne",
+   "rows": 14,
+   "client_s": 0.005410999998275656,
+   "server_s": 0.002
+  },
+  {
+   "id": "K02",
+   "category": "kontynuacja",
+   "query": "zwiększ do 100 m",
+   "rows": 62,
+   "client_s": 0.007548900000983849,
+   "server_s": 0.002
+  },
+  {
+   "id": "K03",
+   "category": "kontynuacja",
+   "query": "a wyższe niż 30 m?",
+   "rows": 1,
+   "client_s": 0.017023000000335742,
+   "server_s": 0.014
+  },
+  {
+   "id": "K04",
+   "category": "kontynuacja",
+   "query": "a w powiecie kłodzkim?",
+   "rows": 96,
+   "client_s": 0.005510599999979604,
+   "server_s": 0.001
+  },
+  {
+   "id": "K05",
+   "category": "kontynuacja",
+   "query": "a do 2 km?",
+   "rows": 91,
+   "client_s": 0.02262200000041048,
+   "server_s": 0.017
+  },
+  {
+   "id": "K06",
+   "category": "kontynuacja",
+   "query": "tylko kominy",
+   "rows": 4,
+   "client_s": 0.012856599998485763,
+   "server_s": 0.01
+  },
+  {
+   "id": "K07",
+   "category": "kontynuacja",
+   "query": "a w powiecie augustowskim?",
+   "rows": 1,
+   "client_s": 0.009933699999237433,
+   "server_s": 0.007
+  },
+  {
+   "id": "K08",
+   "category": "kontynuacja",
+   "query": "a teraz gminne",
+   "rows": 1000,
+   "client_s": 0.030366200000571553,
+   "server_s": 0.019
+  },
+  {
+   "id": "K09",
+   "category": "kontynuacja",
+   "query": "a ile ich jest?",
+   "rows": 1,
+   "client_s": 0.050099000000045635,
+   "server_s": 0.047
+  },
+  {
+   "id": "K10",
+   "category": "kontynuacja",
+   "query": "Znajdź drogę S8",
+   "rows": 101,
+   "client_s": 0.009750900000653928,
+   "server_s": 0.007
+  },
+  {
+   "id": "K11",
+   "category": "kontynuacja",
+   "query": "a bez warunku pięter",
+   "rows": 1000,
+   "client_s": 0.02963619999718503,
+   "server_s": 0.012
+  },
+  {
+   "id": "L01",
+   "category": "odpornosc_jezykowa",
+   "query": "znajdz budynki mieszkalne w powiecie zambrowskim",
+   "rows": 1000,
+   "client_s": 0.03081729999757954,
+   "server_s": 0.012
+  },
+  {
+   "id": "L02",
+   "category": "odpornosc_jezykowa",
+   "query": "pokaz kominy w powiecie zambrowskim wyzsze niz 40 m",
+   "rows": 1,
+   "client_s": 0.014387600000191014,
+   "server_s": 0.011
+  },
+  {
+   "id": "L03",
+   "category": "odpornosc_jezykowa",
+   "query": "Chcę zobaczyć wszystkie budynki biurowe w województwie mazowieckim",
+   "rows": 84,
+   "client_s": 0.022332799999276176,
+   "server_s": 0.018
+  },
+  {
+   "id": "L04",
+   "category": "odpornosc_jezykowa",
+   "query": "budynki mieszkalne zambrowski",
+   "rows": 1000,
+   "client_s": 0.02975929999956861,
+   "server_s": 0.013
+  },
+  {
+   "id": "L05",
+   "category": "odpornosc_jezykowa",
+   "query": "Interesują mnie obiekty techniczne w powiecie kłodzkim, które mają ponad 60 metrów",
+   "rows": 1,
+   "client_s": 0.0024080000002868474,
+   "server_s": 0.0
+  },
+  {
+   "id": "L06",
+   "category": "odpornosc_jezykowa",
+   "query": "Find residential buildings in Zambrowski county",
+   "rows": 1000,
+   "client_s": 0.03453349999836064,
+   "server_s": 0.015
+  },
+  {
+   "id": "L07",
+   "category": "odpornosc_jezykowa",
+   "query": "Gdzie są budynki przemysłowe w okolicy drogi S8? (do 500 m)",
+   "rows": 27,
+   "client_s": 0.025183000001561595,
+   "server_s": 0.022
+  },
+  {
+   "id": "L08",
+   "category": "odpornosc_jezykowa",
+   "query": "Wyszukaj drogi o nawierzchni gruntowej w powiecie zambrowskim",
+   "rows": 1000,
+   "client_s": 0.028193599999212893,
+   "server_s": 0.013
+  },
+  {
+   "id": "L09",
+   "category": "odpornosc_jezykowa",
+   "query": "Budynki mieszkalne powyżej trzech pięter w powiecie zambrowskim",
+   "rows": 146,
+   "client_s": 0.04341520000161836,
+   "server_s": 0.039
+  },
+  {
+   "id": "L10",
+   "category": "odpornosc_jezykowa",
+   "query": "Ile jest kominów w pow. zambrowskim?",
+   "rows": 1,
+   "client_s": 0.016155999997863546,
+   "server_s": 0.013
+  },
+  {
+   "id": "L12",
+   "category": "odpornosc_jezykowa",
+   "query": "Pokaż budynki w odległości pół kilometra od drogi 63",
+   "rows": 1000,
+   "client_s": 0.13732679999884567,
+   "server_s": 0.117
+  }
+ ],
+ "e2e": [
+  {
+   "id": "B01",
+   "category": "budynki",
+   "query": "Znajdź budynki mieszkalne w powiecie zambrowskim",
+   "status": 200,
+   "rows": 1000,
+   "bytes": 465955,
+   "total_s": 1.714926500000729,
+   "model_s": 1.6101788999985729,
+   "neo4j_s": 0.0922102000004088,
+   "cadastre_s": 0.0,
+   "other_s": 0.0125374000017473
+  },
+  {
+   "id": "B02",
+   "category": "budynki",
+   "query": "Pokaż budynki przemysłowe w powiecie piotrkowskim",
+   "status": 200,
+   "rows": 59,
+   "bytes": 25711,
+   "total_s": 1.5729642000005697,
+   "model_s": 1.5055112999980338,
+   "neo4j_s": 0.0633309000004374,
+   "cadastre_s": 0.0,
+   "other_s": 0.004122000002098503
+  },
+  {
+   "id": "B03",
+   "category": "budynki",
+   "query": "Znajdź budynki biurowe w województwie dolnośląskim",
+   "status": 200,
+   "rows": 186,
+   "bytes": 94372,
+   "total_s": 1.717458400002215,
+   "model_s": 1.6436519000017142,
+   "neo4j_s": 0.06889629999932367,
+   "cadastre_s": 0.0,
+   "other_s": 0.004910200001177145
+  },
+  {
+   "id": "B04",
+   "category": "budynki",
+   "query": "Znajdź budynki mające więcej niż 4 kondygnacje w powiecie zambrowskim",
+   "status": 200,
+   "rows": 99,
+   "bytes": 15615,
+   "total_s": 1.6122102000008454,
+   "model_s": 1.524227999998402,
+   "neo4j_s": 0.0840226000000257,
+   "cadastre_s": 0.0,
+   "other_s": 0.003959600002417574
+  },
+  {
+   "id": "B05",
+   "category": "budynki",
+   "query": "Znajdź budynki mieszkalne z co najmniej 5 piętrami w województwie mazowieckim",
+   "status": 200,
+   "rows": 55,
+   "bytes": 9561,
+   "total_s": 2.0646330999989004,
+   "model_s": 1.9981754000000365,
+   "neo4j_s": 0.0627478999995219,
+   "cadastre_s": 0.0,
+   "other_s": 0.003709799999342067
+  },
+  {
+   "id": "B06",
+   "category": "budynki",
+   "query": "Pokaż budynki handlowo-usługowe w powiecie augustowskim",
+   "status": 200,
+   "rows": 24,
+   "bytes": 11838,
+   "total_s": 1.5834504000013112,
+   "model_s": 1.5030900000019756,
+   "neo4j_s": 0.07693450000078883,
+   "cadastre_s": 0.0,
+   "other_s": 0.003425899998546811
+  },
+  {
+   "id": "B07",
+   "category": "budynki",
+   "query": "Znajdź budynki szpitali i opieki zdrowotnej",
+   "status": 200,
+   "rows": 292,
+   "bytes": 213194,
+   "total_s": 1.5389962999979616,
+   "model_s": 1.3258924999972805,
+   "neo4j_s": 0.20681150000018533,
+   "cadastre_s": 0.0,
+   "other_s": 0.006292300000495743
+  },
+  {
+   "id": "B08",
+   "category": "budynki",
+   "query": "Znajdź budynki magazynowe w powiecie bolesławieckim",
+   "status": 200,
+   "rows": 0,
+   "bytes": 1191,
+   "total_s": 1.704004499999428,
+   "model_s": 1.6505571000016062,
+   "neo4j_s": 0.05048909999823081,
+   "cadastre_s": 0.0,
+   "other_s": 0.002958299999590963
+  },
+  {
+   "id": "B09",
+   "category": "budynki",
+   "query": "Znajdź budynki mające nie więcej niż 2 kondygnacje w powiecie kłodzkim",
+   "status": 200,
+   "rows": 0,
+   "bytes": 874,
+   "total_s": 1.533424000001105,
+   "model_s": 1.4592148000010638,
+   "neo4j_s": 0.07107410000025993,
+   "cadastre_s": 0.0,
+   "other_s": 0.0031350999997812323
+  },
+  {
+   "id": "B10",
+   "category": "budynki",
+   "query": "Pokaż budynki oświaty w powiecie zambrowskim",
+   "status": 200,
+   "rows": 94,
+   "bytes": 65611,
+   "total_s": 1.635542299998633,
+   "model_s": 1.5215487999994366,
+   "neo4j_s": 0.10962709999876097,
+   "cadastre_s": 0.0,
+   "other_s": 0.004366400000435533
+  },
+  {
+   "id": "B11",
+   "category": "budynki",
+   "query": "Znajdź budynki z dokładnie 3 piętrami w powiecie olsztyńskim",
+   "status": 200,
+   "rows": 12,
+   "bytes": 6155,
+   "total_s": 1.5268442999986291,
+   "model_s": 1.4656214999995427,
+   "neo4j_s": 0.05643609999970067,
+   "cadastre_s": 0.0,
+   "other_s": 0.004786699999385746
+  },
+  {
+   "id": "B12",
+   "category": "budynki",
+   "query": "Znajdź budynki gospodarcze dla rolnictwa w powiecie zambrowskim",
+   "status": 200,
+   "rows": 1000,
+   "bytes": 454407,
+   "total_s": 2.1052569999992556,
+   "model_s": 1.973217200000363,
+   "neo4j_s": 0.10974290000012843,
+   "cadastre_s": 0.0,
+   "other_s": 0.022296899998764275
+  },
+  {
+   "id": "P01",
+   "category": "budowle",
+   "query": "Znajdź kominy w powiecie zambrowskim",
+   "status": 200,
+   "rows": 12,
+   "bytes": 2610,
+   "total_s": 1.6244205000002694,
+   "model_s": 1.552023600001121,
+   "neo4j_s": 0.0693035999975109,
+   "cadastre_s": 0.0,
+   "other_s": 0.0030933000016375445
+  },
+  {
+   "id": "P02",
+   "category": "budowle",
+   "query": "Pokaż budowle techniczne w powiecie kłodzkim",
+   "status": 200,
+   "rows": 121,
+   "bytes": 17899,
+   "total_s": 1.3403260999984923,
+   "model_s": 1.2630510000017239,
+   "neo4j_s": 0.07267109999884269,
+   "cadastre_s": 0.0,
+   "other_s": 0.004603999997925712
+  },
+  {
+   "id": "P03",
+   "category": "budowle",
+   "query": "Znajdź budowle techniczne wyższe niż 50 metrów",
+   "status": 200,
+   "rows": 70,
+   "bytes": 10718,
+   "total_s": 1.4031098000014026,
+   "model_s": 1.343816099997639,
+   "neo4j_s": 0.055837900003098184,
+   "cadastre_s": 0.0,
+   "other_s": 0.0034558000006654765
+  },
+  {
+   "id": "P04",
+   "category": "budowle",
+   "query": "Znajdź wieże widokowe w województwie dolnośląskim",
+   "status": 200,
+   "rows": 27,
+   "bytes": 5268,
+   "total_s": 1.8503459999992629,
+   "model_s": 1.7760082999993756,
+   "neo4j_s": 0.07124260000273352,
+   "cadastre_s": 0.0,
+   "other_s": 0.0030950999971537385
+  },
+  {
+   "id": "P05",
+   "category": "budowle",
+   "query": "Znajdź maszty telekomunikacyjne",
+   "status": 200,
+   "rows": 31,
+   "bytes": 5623,
+   "total_s": 1.310733900001651,
+   "model_s": 1.2544005000017933,
+   "neo4j_s": 0.05236280000099214,
+   "cadastre_s": 0.0,
+   "other_s": 0.003970599998865509
+  },
+  {
+   "id": "P06",
+   "category": "budowle",
+   "query": "Pokaż wieże przeciwpożarowe",
+   "status": 200,
+   "rows": 13,
+   "bytes": 2825,
+   "total_s": 1.443540899999789,
+   "model_s": 1.386561499999516,
+   "neo4j_s": 0.0530112000014924,
+   "cadastre_s": 0.0,
+   "other_s": 0.003968199998780619
+  },
+  {
+   "id": "P07",
+   "category": "budowle",
+   "query": "Znajdź kominy wyższe niż 40 m w powiecie zambrowskim",
+   "status": 200,
+   "rows": 4,
+   "bytes": 1522,
+   "total_s": 1.6417583000002196,
+   "model_s": 1.5561094000004232,
+   "neo4j_s": 0.08206799999970826,
+   "cadastre_s": 0.0,
+   "other_s": 0.0035809000000881497
+  },
+  {
+   "id": "P08",
+   "category": "budowle",
+   "query": "Znajdź słupy energetyczne w powiecie oleśnickim",
+   "status": 200,
+   "rows": 0,
+   "bytes": 1148,
+   "total_s": 1.5787326999998186,
+   "model_s": 1.520722699999169,
+   "neo4j_s": 0.05419420000180253,
+   "cadastre_s": 0.0,
+   "other_s": 0.0038157999988470692
+  },
+  {
+   "id": "P09",
+   "category": "budowle",
+   "query": "Pokaż budowle techniczne o wysokości co najmniej 100 metrów w województwie dolnośląskim",
+   "status": 200,
+   "rows": 12,
+   "bytes": 2633,
+   "total_s": 1.7846399000009114,
+   "model_s": 1.7088388999982271,
+   "neo4j_s": 0.07266900000104215,
+   "cadastre_s": 0.0,
+   "other_s": 0.0031320000016421545
+  },
+  {
+   "id": "P10",
+   "category": "budowle",
+   "query": "Znajdź wieże obserwacyjne w powiecie zambrowskim",
+   "status": 200,
+   "rows": 1,
+   "bytes": 1381,
+   "total_s": 1.7427637000000686,
+   "model_s": 1.679778500001703,
+   "neo4j_s": 0.06015710000065155,
+   "cadastre_s": 0.0,
+   "other_s": 0.002828099997714162
+  },
+  {
+   "id": "P11",
+   "category": "budowle",
+   "query": "Pokaż obiekty techniczne niższe niż 15 m w powiecie strzelińskim",
+   "status": 200,
+   "rows": 0,
+   "bytes": 894,
+   "total_s": 1.6246126999976696,
+   "model_s": 1.5693725000019185,
+   "neo4j_s": 0.05225340000106371,
+   "cadastre_s": 0.0,
+   "other_s": 0.002986799994687317
+  },
+  {
+   "id": "P12",
+   "category": "budowle",
+   "query": "Znajdź wieże szybów kopalnianych",
+   "status": 200,
+   "rows": 0,
+   "bytes": 1014,
+   "total_s": 1.4902393000011216,
+   "model_s": 1.4319504999984929,
+   "neo4j_s": 0.054855300000781426,
+   "cadastre_s": 0.0,
+   "other_s": 0.0034335000018472783
+  },
+  {
+   "id": "R01",
+   "category": "drogi",
+   "query": "Znajdź drogi krajowe w powiecie zambrowskim",
+   "status": 200,
+   "rows": 338,
+   "bytes": 143392,
+   "total_s": 1.9538104999992356,
+   "model_s": 1.8735859999978857,
+   "neo4j_s": 0.0734362000002875,
+   "cadastre_s": 0.0,
+   "other_s": 0.006788300001062453
+  },
+  {
+   "id": "R02",
+   "category": "drogi",
+   "query": "Pokaż drogi wojewódzkie",
+   "status": 200,
+   "rows": 59,
+   "bytes": 26024,
+   "total_s": 1.7609376000000339,
+   "model_s": 1.6873936999982106,
+   "neo4j_s": 0.06971970000086003,
+   "cadastre_s": 0.0,
+   "other_s": 0.003824200000963174
+  },
+  {
+   "id": "R03",
+   "category": "drogi",
+   "query": "Pokaż wszystkie drogi gruntowe",
+   "status": 200,
+   "rows": 1000,
+   "bytes": 642405,
+   "total_s": 1.212187900000572,
+   "model_s": 1.1173285999975633,
+   "neo4j_s": 0.07986800000071526,
+   "cadastre_s": 0.0,
+   "other_s": 0.014991300002293428
+  },
+  {
+   "id": "R04",
+   "category": "drogi",
+   "query": "Znajdź drogi asfaltowe w powiecie zambrowskim",
+   "status": 200,
+   "rows": 1000,
+   "bytes": 485422,
+   "total_s": 1.5867820999992546,
+   "model_s": 1.4814789000010933,
+   "neo4j_s": 0.08531330000187154,
+   "cadastre_s": 0.0,
+   "other_s": 0.01998989999628975
+  },
+  {
+   "id": "R05",
+   "category": "drogi",
+   "query": "Pokaż drogę S8",
+   "status": 200,
+   "rows": 101,
+   "bytes": 46597,
+   "total_s": 1.3519914000025892,
+   "model_s": 1.288346699999238,
+   "neo4j_s": 0.060108300000138115,
+   "cadastre_s": 0.0,
+   "other_s": 0.0035364000032132026
+  },
+  {
+   "id": "R06",
+   "category": "drogi",
+   "query": "Znajdź drogę krajową numer 63",
+   "status": 200,
+   "rows": 338,
+   "bytes": 136032,
+   "total_s": 1.6996589000009408,
+   "model_s": 1.6064095000001544,
+   "neo4j_s": 0.08699029999843333,
+   "cadastre_s": 0.0,
+   "other_s": 0.00625910000235308
+  },
+  {
+   "id": "R07",
+   "category": "drogi",
+   "query": "Znajdź drogi ekspresowe",
+   "status": 200,
+   "rows": 74,
+   "bytes": 39176,
+   "total_s": 1.6747321000002557,
+   "model_s": 1.5849276000008103,
+   "neo4j_s": 0.08599459999823011,
+   "cadastre_s": 0.0,
+   "other_s": 0.003809900001215283
+  },
+  {
+   "id": "R08",
+   "category": "drogi",
+   "query": "Pokaż drogi powiatowe o nawierzchni żwirowej",
+   "status": 200,
+   "rows": 437,
+   "bytes": 271006,
+   "total_s": 1.783203399998456,
+   "model_s": 1.6811687000008533,
+   "neo4j_s": 0.09411719999843626,
+   "cadastre_s": 0.0,
+   "other_s": 0.007917499999166466
+  },
+  {
+   "id": "R09",
+   "category": "drogi",
+   "query": "Znajdź drogi gminne w powiecie zambrowskim",
+   "status": 200,
+   "rows": 1000,
+   "bytes": 649629,
+   "total_s": 2.094202200001746,
+   "model_s": 1.948188399997889,
+   "neo4j_s": 0.12265019999904325,
+   "cadastre_s": 0.0,
+   "other_s": 0.023363600004813634
+  },
+  {
+   "id": "R10",
+   "category": "drogi",
+   "query": "Pokaż drogę wojewódzką 679",
+   "status": 200,
+   "rows": 58,
+   "bytes": 24359,
+   "total_s": 2.355006100002356,
+   "model_s": 2.272557500000403,
+   "neo4j_s": 0.07796549999693525,
+   "cadastre_s": 0.0,
+   "other_s": 0.004483100005018059
+  },
+  {
+   "id": "R11",
+   "category": "drogi",
+   "query": "Znajdź drogi wewnętrzne w powiecie zambrowskim",
+   "status": 200,
+   "rows": 1000,
+   "bytes": 664819,
+   "total_s": 2.0221206999995047,
+   "model_s": 1.9091017999999167,
+   "neo4j_s": 0.09180429999832995,
+   "cadastre_s": 0.0,
+   "other_s": 0.021214600001258077
+  },
+  {
+   "id": "R12",
+   "category": "drogi",
+   "query": "Pokaż drogę 1993B",
+   "status": 200,
+   "rows": 79,
+   "bytes": 32104,
+   "total_s": 1.3082757000011043,
+   "model_s": 1.2158715000005031,
+   "neo4j_s": 0.08774540000013076,
+   "cadastre_s": 0.0,
+   "other_s": 0.0046588000004703645
+  },
+  {
+   "id": "R13",
+   "category": "drogi",
+   "query": "Znajdź drogi główne o nawierzchni bitumicznej",
+   "status": 200,
+   "rows": 323,
+   "bytes": 129465,
+   "total_s": 2.0204789000017627,
+   "model_s": 1.9192928000011307,
+   "neo4j_s": 0.09457260000272072,
+   "cadastre_s": 0.0,
+   "other_s": 0.006613499997911276
+  },
+  {
+   "id": "N01",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki w odległości 200 m od drogi S8",
+   "status": 200,
+   "rows": 531,
+   "bytes": 314346,
+   "total_s": 2.0418002999977034,
+   "model_s": 1.8285337000015716,
+   "neo4j_s": 0.20253289999891422,
+   "cadastre_s": 0.0,
+   "other_s": 0.010733699997217627
+  },
+  {
+   "id": "N02",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź kominy do 1 km od drogi 63",
+   "status": 200,
+   "rows": 8,
+   "bytes": 85644,
+   "total_s": 2.279333800001041,
+   "model_s": 2.201535899999726,
+   "neo4j_s": 0.07262410000475938,
+   "cadastre_s": 0.0,
+   "other_s": 0.005173799996555317
+  },
+  {
+   "id": "N03",
+   "category": "odleglosc_od_drogi",
+   "query": "Pokaż budynki mieszkalne w odległości 50 metrów od drogi krajowej 63",
+   "status": 200,
+   "rows": 464,
+   "bytes": 318659,
+   "total_s": 2.346989500001655,
+   "model_s": 2.1882657000023755,
+   "neo4j_s": 0.14888989999963087,
+   "cadastre_s": 0.0,
+   "other_s": 0.009833899999648565
+  },
+  {
+   "id": "N04",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budowle techniczne w promieniu 2 km od drogi ekspresowej",
+   "status": 200,
+   "rows": 57,
+   "bytes": 56037,
+   "total_s": 1.9237486000019999,
+   "model_s": 1.8060011000015948,
+   "neo4j_s": 0.11313669999799458,
+   "cadastre_s": 0.0,
+   "other_s": 0.004610800002410542
+  },
+  {
+   "id": "N05",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki przy drodze 66",
+   "status": 200,
+   "rows": 347,
+   "bytes": 202394,
+   "total_s": 1.8348030999986804,
+   "model_s": 1.7372582999996666,
+   "neo4j_s": 0.08767489999809186,
+   "cadastre_s": 0.0,
+   "other_s": 0.009869900000921916
+  },
+  {
+   "id": "N06",
+   "category": "odleglosc_od_drogi",
+   "query": "Pokaż budynki przemysłowe w pobliżu drogi S8",
+   "status": 200,
+   "rows": 53,
+   "bytes": 87983,
+   "total_s": 2.0248176000022795,
+   "model_s": 1.891395200000261,
+   "neo4j_s": 0.12546519999887096,
+   "cadastre_s": 0.0,
+   "other_s": 0.007957200003147591
+  },
+  {
+   "id": "N07",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki w odległości 1,5 km od drogi wojewódzkiej 679",
+   "status": 200,
+   "rows": 1000,
+   "bytes": 510411,
+   "total_s": 2.732648100001825,
+   "model_s": 2.4654798000010487,
+   "neo4j_s": 0.24975160000030883,
+   "cadastre_s": 0.0,
+   "other_s": 0.017416700000467245
+  },
+  {
+   "id": "N08",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budowle techniczne wyższe niż 30 m w odległości 3 km od drogi S8",
+   "status": 200,
+   "rows": 11,
+   "bytes": 65000,
+   "total_s": 2.408446000001277,
+   "model_s": 2.3253025000012713,
+   "neo4j_s": 0.07748180000271532,
+   "cadastre_s": 0.0,
+   "other_s": 0.00566169999729027
+  },
+  {
+   "id": "N09",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki z więcej niż 2 kondygnacjami w odległości 300 m od drogi 63 w powiecie zambrowskim",
+   "status": 200,
+   "rows": 407,
+   "bytes": 319206,
+   "total_s": 11.176614700001664,
+   "model_s": 2.456539499999053,
+   "neo4j_s": 8.708165200001531,
+   "cadastre_s": 0.0,
+   "other_s": 0.011910000001080334
+  },
+  {
+   "id": "N10",
+   "category": "odleglosc_od_drogi",
+   "query": "Pokaż kominy w pobliżu dróg gruntowych",
+   "status": 200,
+   "rows": 5,
+   "bytes": 789920,
+   "total_s": 2.684726800001954,
+   "model_s": 2.4687880000019504,
+   "neo4j_s": 0.19611640000221087,
+   "cadastre_s": 0.0,
+   "other_s": 0.019822399997792672
+  },
+  {
+   "id": "N11",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki do 250 m od drogi powiatowej 2025B",
+   "status": 200,
+   "rows": 1000,
+   "bytes": 512748,
+   "total_s": 2.4057562000016333,
+   "model_s": 2.2482670999997936,
+   "neo4j_s": 0.13822249999793712,
+   "cadastre_s": 0.0,
+   "other_s": 0.019266600003902568
+  },
+  {
+   "id": "N12",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki handlowo-usługowe w odległości 500 m od drogi krajowej",
+   "status": 200,
+   "rows": 290,
+   "bytes": 310612,
+   "total_s": 2.6227653000023565,
+   "model_s": 2.385827899997821,
+   "neo4j_s": 0.22343399999954272,
+   "cadastre_s": 0.0,
+   "other_s": 0.013503400004992727
+  },
+  {
+   "id": "A01",
+   "category": "ulice_adresy",
+   "query": "Znajdź ulicę Ostrowską w Zambrowie",
+   "status": 200,
+   "rows": 1,
+   "bytes": 3979,
+   "total_s": 1.7363480999993044,
+   "model_s": 1.6621474999992643,
+   "neo4j_s": 0.07027169999855687,
+   "cadastre_s": 0.0,
+   "other_s": 0.003928900001483271
+  },
+  {
+   "id": "A02",
+   "category": "ulice_adresy",
+   "query": "Pokaż adres Białostocka 49 w Zambrowie",
+   "status": 200,
+   "rows": 0,
+   "bytes": 795,
+   "total_s": 1.8648857999978645,
+   "model_s": 1.7878109000012046,
+   "neo4j_s": 0.07406360000095447,
+   "cadastre_s": 0.0,
+   "other_s": 0.0030112999957054853
+  },
+  {
+   "id": "A03",
+   "category": "ulice_adresy",
+   "query": "Znajdź budynki przy ulicy Kościelnej w Zambrowie",
+   "status": 200,
+   "rows": 10,
+   "bytes": 9412,
+   "total_s": 2.3192258999988553,
+   "model_s": 2.2307682999999088,
+   "neo4j_s": 0.08532069999637315,
+   "cadastre_s": 0.0,
+   "other_s": 0.003136900002573384
+  },
+  {
+   "id": "A04",
+   "category": "ulice_adresy",
+   "query": "Znajdź budynki w odległości 100 m od ulicy Mazowieckiej w Zambrowie",
+   "status": 200,
+   "rows": 211,
+   "bytes": 119474,
+   "total_s": 1.9203798000016832,
+   "model_s": 1.818028099998628,
+   "neo4j_s": 0.09674779999477323,
+   "cadastre_s": 0.0,
+   "other_s": 0.005603900008281926
+  },
+  {
+   "id": "A05",
+   "category": "ulice_adresy",
+   "query": "Znajdź budynki w odległości 200 m od adresu Ostrowska 22 w Zambrowie",
+   "status": 200,
+   "rows": 111,
+   "bytes": 55986,
+   "total_s": 2.4855825000013283,
+   "model_s": 2.3701542999988305,
+   "neo4j_s": 0.11018769999645883,
+   "cadastre_s": 0.0,
+   "other_s": 0.005240500006038928
+  },
+  {
+   "id": "A06",
+   "category": "ulice_adresy",
+   "query": "Pokaż ulice w miejscowości Rutki-Kossaki",
+   "status": 200,
+   "rows": 0,
+   "bytes": 812,
+   "total_s": 2.0698875000016415,
+   "model_s": 1.989478000003146,
+   "neo4j_s": 0.07747530000051484,
+   "cadastre_s": 0.0,
+   "other_s": 0.0029341999979806133
+  },
+  {
+   "id": "A07",
+   "category": "ulice_adresy",
+   "query": "Znajdź budynki mieszkalne przy ulicy Sadowej w Zambrowie",
+   "status": 200,
+   "rows": 21,
+   "bytes": 15625,
+   "total_s": 1.9057162999997672,
+   "model_s": 1.8479626000007556,
+   "neo4j_s": 0.05444030000217026,
+   "cadastre_s": 0.0,
+   "other_s": 0.0033133999968413264
+  },
+  {
+   "id": "A08",
+   "category": "ulice_adresy",
+   "query": "Znajdź kominy w odległości 500 m od ulicy Elektrycznej w Zambrowie",
+   "status": 200,
+   "rows": 1,
+   "bytes": 3121,
+   "total_s": 2.445812999998452,
+   "model_s": 2.376802700000553,
+   "neo4j_s": 0.06582119999802671,
+   "cadastre_s": 0.0,
+   "other_s": 0.003189099999872269
+  },
+  {
+   "id": "A09",
+   "category": "ulice_adresy",
+   "query": "Pokaż ulicę Henryka Sienkiewicza w Zambrowie",
+   "status": 200,
+   "rows": 1,
+   "bytes": 2511,
+   "total_s": 1.357836800001678,
+   "model_s": 1.2843681999984256,
+   "neo4j_s": 0.07035940000059782,
+   "cadastre_s": 0.0,
+   "other_s": 0.0031092000026546884
+  },
+  {
+   "id": "A10",
+   "category": "ulice_adresy",
+   "query": "Znajdź ulice w Szumowie",
+   "status": 200,
+   "rows": 176,
+   "bytes": 180974,
+   "total_s": 1.1562713999992411,
+   "model_s": 1.0903828000009526,
+   "neo4j_s": 0.056810800000675954,
+   "cadastre_s": 0.0,
+   "other_s": 0.009077799997612601
+  },
+  {
+   "id": "A11",
+   "category": "ulice_adresy",
+   "query": "Pokaż budynki przy ulicy Targowej",
+   "status": 200,
+   "rows": 5,
+   "bytes": 5495,
+   "total_s": 1.7727076999981364,
+   "model_s": 1.6981669000015245,
+   "neo4j_s": 0.0707658999999694,
+   "cadastre_s": 0.0,
+   "other_s": 0.003774899996642489
+  },
+  {
+   "id": "A12",
+   "category": "ulice_adresy",
+   "query": "Znajdź adres Białostocka 26 w Zambrowie",
+   "status": 200,
+   "rows": 0,
+   "bytes": 796,
+   "total_s": 1.647806799999671,
+   "model_s": 1.5812926999969932,
+   "neo4j_s": 0.06392480000067735,
+   "cadastre_s": 0.0,
+   "other_s": 0.0025893000020005275
+  },
+  {
+   "id": "D01",
+   "category": "dzialki",
+   "query": "Znajdź działkę przy ulicy Ostrowskiej 22 w Zambrowie",
+   "status": 200,
+   "rows": 1,
+   "bytes": 1231,
+   "total_s": 1.441548700000567,
+   "model_s": 0.9146961000005831,
+   "neo4j_s": 0.0,
+   "cadastre_s": 0.5242708000005223,
+   "other_s": 0.0025817999994615093
+  },
+  {
+   "id": "D02",
+   "category": "dzialki",
+   "query": "Pokaż działkę 618 w obrębie Zambrów",
+   "status": 200,
+   "rows": 1,
+   "bytes": 1151,
+   "total_s": 0.8340583999997762,
+   "model_s": 0.527366999998776,
+   "neo4j_s": 0.0,
+   "cadastre_s": 0.30353420000028564,
+   "other_s": 0.0031572000007145107
+  },
+  {
+   "id": "D03",
+   "category": "dzialki",
+   "query": "Znajdź działkę 022602_1.0003.59",
+   "status": 200,
+   "rows": 1,
+   "bytes": 1318,
+   "total_s": 0.30219900000156485,
+   "model_s": 0.0,
+   "neo4j_s": 0.0,
+   "cadastre_s": 0.29957950000243727,
+   "other_s": 0.0026194999991275836
+  },
+  {
+   "id": "D04",
+   "category": "dzialki",
+   "query": "Co stoi na działce 201401_1.0001.1270/6?",
+   "status": 200,
+   "rows": 10,
+   "bytes": 8221,
+   "total_s": 0.33045299999866984,
+   "model_s": 0.0,
+   "neo4j_s": 0.0,
+   "cadastre_s": 0.32779329999902984,
+   "other_s": 0.0026596999996399973
+  },
+  {
+   "id": "D05",
+   "category": "dzialki",
+   "query": "Jaki budynek jest pod adresem Białostocka 49 w Zambrowie?",
+   "status": 200,
+   "rows": 1,
+   "bytes": 1133,
+   "total_s": 1.318809099997452,
+   "model_s": 0.7327687999968475,
+   "neo4j_s": 0.0,
+   "cadastre_s": 0.5786585999994713,
+   "other_s": 0.00738170000113314
+  },
+  {
+   "id": "D06",
+   "category": "dzialki",
+   "query": "Pokaż działkę pod adresem Marszałkowska 10 w Warszawie",
+   "status": 200,
+   "rows": 0,
+   "bytes": 506,
+   "total_s": 1.3057392999980948,
+   "model_s": 0.7933809000023757,
+   "neo4j_s": 0.0,
+   "cadastre_s": 0.5040789000013319,
+   "other_s": 0.008279499994387152
+  },
+  {
+   "id": "D07",
+   "category": "dzialki",
+   "query": "Co jest na działce przy Kościelnej 5 w Zambrowie?",
+   "status": 200,
+   "rows": 2,
+   "bytes": 2303,
+   "total_s": 1.5044634000005317,
+   "model_s": 0.7701550000019779,
+   "neo4j_s": 0.0,
+   "cadastre_s": 0.7310095000029833,
+   "other_s": 0.0032988999955705367
+  },
+  {
+   "id": "D08",
+   "category": "dzialki",
+   "query": "Pokaż działkę numer 1270/6 w Zambrowie",
+   "status": 200,
+   "rows": 1,
+   "bytes": 1102,
+   "total_s": 0.9044063000001188,
+   "model_s": 0.5505599000025541,
+   "neo4j_s": 0.0,
+   "cadastre_s": 0.3511069000014686,
+   "other_s": 0.0027394999960961286
+  },
+  {
+   "id": "D09",
+   "category": "dzialki",
+   "query": "Jakie obiekty są na działce 1270/6 w obrębie Zambrów?",
+   "status": 200,
+   "rows": 10,
+   "bytes": 8241,
+   "total_s": 1.0344917999973404,
+   "model_s": 0.6614014000006136,
+   "neo4j_s": 0.0,
+   "cadastre_s": 0.36877349999849685,
+   "other_s": 0.004316899998229928
+  },
+  {
+   "id": "D10",
+   "category": "dzialki",
+   "query": "Pokaż budynek z ewidencji pod adresem Ostrowska 5, Zambrów",
+   "status": 200,
+   "rows": 1,
+   "bytes": 1326,
+   "total_s": 1.3922152000013739,
+   "model_s": 0.8080711999973573,
+   "neo4j_s": 0.0,
+   "cadastre_s": 0.5778900000004796,
+   "other_s": 0.00625400000353693
+  },
+  {
+   "id": "D11",
+   "category": "dzialki",
+   "query": "Znajdź działkę numer 120 w miejscowości Kołaki Kościelne",
+   "status": 200,
+   "rows": 0,
+   "bytes": 497,
+   "total_s": 0.9181567999985418,
+   "model_s": 0.6789102000002458,
+   "neo4j_s": 0.0,
+   "cadastre_s": 0.23069519999990007,
+   "other_s": 0.008551399998395937
+  },
+  {
+   "id": "D12",
+   "category": "dzialki",
+   "query": "Pokaż działkę 15/2 w obrębie Szumowo",
+   "status": 200,
+   "rows": 1,
+   "bytes": 1009,
+   "total_s": 0.9230084999981045,
+   "model_s": 0.49601590000020224,
+   "neo4j_s": 0.0,
+   "cadastre_s": 0.4223517000027641,
+   "other_s": 0.00464089999513817
+  },
+  {
+   "id": "S01",
+   "category": "statystyki",
+   "query": "Ile jest budynków mieszkalnych w powiecie zambrowskim?",
+   "status": 200,
+   "rows": 1,
+   "bytes": 1026,
+   "total_s": 1.5482998000006774,
+   "model_s": 1.4369690000021365,
+   "neo4j_s": 0.1081281000006129,
+   "cadastre_s": 0.0,
+   "other_s": 0.0032026999979279935
+  },
+  {
+   "id": "S02",
+   "category": "statystyki",
+   "query": "Ile kominów jest w każdym powiecie województwa dolnośląskiego?",
+   "status": 200,
+   "rows": 18,
+   "bytes": 1892,
+   "total_s": 1.6844018999981927,
+   "model_s": 1.6211691999997129,
+   "neo4j_s": 0.060025700000551296,
+   "cadastre_s": 0.0,
+   "other_s": 0.0032069999979285058
+  },
+  {
+   "id": "S03",
+   "category": "statystyki",
+   "query": "Policz budowle techniczne według rodzaju w powiecie kłodzkim",
+   "status": 200,
+   "rows": 4,
+   "bytes": 877,
+   "total_s": 1.2141555999987759,
+   "model_s": 1.1332393999982742,
+   "neo4j_s": 0.0775143000028038,
+   "cadastre_s": 0.0,
+   "other_s": 0.0034018999976979103
+  },
+  {
+   "id": "S04",
+   "category": "statystyki",
+   "query": "Jaka jest średnia wysokość kominów w powiecie zambrowskim?",
+   "status": 200,
+   "rows": 1,
+   "bytes": 1106,
+   "total_s": 1.5125838999992993,
+   "model_s": 1.4467113999999128,
+   "neo4j_s": 0.06217100000139908,
+   "cadastre_s": 0.0,
+   "other_s": 0.003701499997987412
+  },
+  {
+   "id": "S05",
+   "category": "statystyki",
+   "query": "Jaka jest maksymalna liczba kondygnacji budynków w powiecie zambrowskim?",
+   "status": 200,
+   "rows": 1,
+   "bytes": 879,
+   "total_s": 1.2732329000027676,
+   "model_s": 1.1980223999998998,
+   "neo4j_s": 0.07212950000030105,
+   "cadastre_s": 0.0,
+   "other_s": 0.003081000002566725
+  },
+  {
+   "id": "S06",
+   "category": "statystyki",
+   "query": "Pokaż 5 najwyższych kominów w województwie dolnośląskim",
+   "status": 200,
+   "rows": 5,
+   "bytes": 2117,
+   "total_s": 2.0484341000010318,
+   "model_s": 1.9874851000022318,
+   "neo4j_s": 0.05770959999790648,
+   "cadastre_s": 0.0,
+   "other_s": 0.003239400000893511
+  },
+  {
+   "id": "S07",
+   "category": "statystyki",
+   "query": "Jaki jest najniższy obiekt techniczny w powiecie zambrowskim?",
+   "status": 200,
+   "rows": 1,
+   "bytes": 1074,
+   "total_s": 1.5356573999997636,
+   "model_s": 1.467448700001114,
+   "neo4j_s": 0.0650482999990345,
+   "cadastre_s": 0.0,
+   "other_s": 0.003160399999615038
+  },
+  {
+   "id": "S08",
+   "category": "statystyki",
+   "query": "Ile jest dróg krajowych w powiecie zambrowskim?",
+   "status": 200,
+   "rows": 1,
+   "bytes": 1031,
+   "total_s": 1.6528684000004432,
+   "model_s": 1.574738499999512,
+   "neo4j_s": 0.07488350000130595,
+   "cadastre_s": 0.0,
+   "other_s": 0.0032463999996252824
+  },
+  {
+   "id": "S09",
+   "category": "statystyki",
+   "query": "Ile dróg jest w powiecie zambrowskim według kategorii zarządzania?",
+   "status": 200,
+   "rows": 6,
+   "bytes": 933,
+   "total_s": 1.2816454999992857,
+   "model_s": 1.1954179999993357,
+   "neo4j_s": 0.08335949999673176,
+   "cadastre_s": 0.0,
+   "other_s": 0.002868000003218185
+  },
+  {
+   "id": "S10",
+   "category": "statystyki",
+   "query": "Ile budynków jest w każdym województwie?",
+   "status": 200,
+   "rows": 16,
+   "bytes": 1211,
+   "total_s": 1.0170211000004201,
+   "model_s": 0.9244360000011511,
+   "neo4j_s": 0.08956259999831673,
+   "cadastre_s": 0.0,
+   "other_s": 0.0030225000009522773
+  },
+  {
+   "id": "S11",
+   "category": "statystyki",
+   "query": "Ile budynków ma więcej niż 3 kondygnacje w powiecie zambrowskim?",
+   "status": 200,
+   "rows": 153,
+   "bytes": 23703,
+   "total_s": 1.5422384000012244,
+   "model_s": 1.448442500000965,
+   "neo4j_s": 0.08980109999902197,
+   "cadastre_s": 0.0,
+   "other_s": 0.003994800001237309
+  },
+  {
+   "id": "S12",
+   "category": "statystyki",
+   "query": "Pokaż 10 budynków z największą liczbą kondygnacji w powiecie zambrowskim",
+   "status": 200,
+   "rows": 10,
+   "bytes": 2427,
+   "total_s": 1.4517042000006768,
+   "model_s": 1.3734746000009181,
+   "neo4j_s": 0.07547940000222297,
+   "cadastre_s": 0.0,
+   "other_s": 0.002750199997535674
+  },
+  {
+   "id": "K01",
+   "category": "kontynuacja",
+   "query": "a teraz tylko mieszkalne",
+   "status": 200,
+   "rows": 14,
+   "bytes": 5522,
+   "total_s": 2.84534640000129,
+   "model_s": 2.7856716999995115,
+   "neo4j_s": 0.05620519999865792,
+   "cadastre_s": 0.0,
+   "other_s": 0.003469500003120629
+  },
+  {
+   "id": "K02",
+   "category": "kontynuacja",
+   "query": "zwiększ do 100 m",
+   "status": 200,
+   "rows": 62,
+   "bytes": 13805,
+   "total_s": 1.8132621999975527,
+   "model_s": 1.7526058000003104,
+   "neo4j_s": 0.056899899998825276,
+   "cadastre_s": 0.0,
+   "other_s": 0.0037564999984169845
+  },
+  {
+   "id": "K03",
+   "category": "kontynuacja",
+   "query": "a wyższe niż 30 m?",
+   "status": 200,
+   "rows": 1,
+   "bytes": 1429,
+   "total_s": 1.8403161000023829,
+   "model_s": 1.7752523999988625,
+   "neo4j_s": 0.0618030000005092,
+   "cadastre_s": 0.0,
+   "other_s": 0.003260700003011152
+  },
+  {
+   "id": "K04",
+   "category": "kontynuacja",
+   "query": "a w powiecie kłodzkim?",
+   "status": 200,
+   "rows": 96,
+   "bytes": 14492,
+   "total_s": 1.5384381000003486,
+   "model_s": 1.4797377000031702,
+   "neo4j_s": 0.054833500002132496,
+   "cadastre_s": 0.0,
+   "other_s": 0.0038668999950459693
+  },
+  {
+   "id": "K05",
+   "category": "kontynuacja",
+   "query": "a do 2 km?",
+   "status": 200,
+   "rows": 91,
+   "bytes": 99486,
+   "total_s": 1.6852587000030326,
+   "model_s": 1.5924376999973902,
+   "neo4j_s": 0.08403940000061993,
+   "cadastre_s": 0.0,
+   "other_s": 0.008781600005022483
+  },
+  {
+   "id": "K06",
+   "category": "kontynuacja",
+   "query": "tylko kominy",
+   "status": 200,
+   "rows": 4,
+   "bytes": 84989,
+   "total_s": 2.011159800000314,
+   "model_s": 1.9171153999996022,
+   "neo4j_s": 0.08825040000010631,
+   "cadastre_s": 0.0,
+   "other_s": 0.0057940000006055925
+  },
+  {
+   "id": "K07",
+   "category": "kontynuacja",
+   "query": "a w powiecie augustowskim?",
+   "status": 200,
+   "rows": 1,
+   "bytes": 999,
+   "total_s": 1.2290192999971623,
+   "model_s": 1.1480819999997038,
+   "neo4j_s": 0.0772346000012476,
+   "cadastre_s": 0.0,
+   "other_s": 0.0037026999962108675
+  },
+  {
+   "id": "K08",
+   "category": "kontynuacja",
+   "query": "a teraz gminne",
+   "status": 200,
+   "rows": 0,
+   "bytes": 1612,
+   "total_s": 2.27781849999883,
+   "model_s": 2.181968199998664,
+   "neo4j_s": 0.09293119999711053,
+   "cadastre_s": 0.0,
+   "other_s": 0.002919100003055064
+  },
+  {
+   "id": "K09",
+   "category": "kontynuacja",
+   "query": "a ile ich jest?",
+   "status": 200,
+   "rows": 1,
+   "bytes": 986,
+   "total_s": 1.2886058000003686,
+   "model_s": 1.1691210999997566,
+   "neo4j_s": 0.11593419999917387,
+   "cadastre_s": 0.0,
+   "other_s": 0.003550500001438195
+  },
+  {
+   "id": "K10",
+   "category": "kontynuacja",
+   "query": "Znajdź drogę S8",
+   "status": 200,
+   "rows": 101,
+   "bytes": 46598,
+   "total_s": 1.1647520000005898,
+   "model_s": 1.1011857000012242,
+   "neo4j_s": 0.05962399999771151,
+   "cadastre_s": 0.0,
+   "other_s": 0.0039423000016540755
+  },
+  {
+   "id": "K11",
+   "category": "kontynuacja",
+   "query": "a bez warunku pięter",
+   "status": 200,
+   "rows": 1000,
+   "bytes": 139437,
+   "total_s": 1.4357301999989431,
+   "model_s": 1.3356763000010687,
+   "neo4j_s": 0.09056250000139698,
+   "cadastre_s": 0.0,
+   "other_s": 0.009491399996477412
+  },
+  {
+   "id": "L01",
+   "category": "odpornosc_jezykowa",
+   "query": "znajdz budynki mieszkalne w powiecie zambrowskim",
+   "status": 200,
+   "rows": 1000,
+   "bytes": 465954,
+   "total_s": 1.912412999998196,
+   "model_s": 1.812559699999838,
+   "neo4j_s": 0.08820560000094702,
+   "cadastre_s": 0.0,
+   "other_s": 0.01164769999741111
+  },
+  {
+   "id": "L02",
+   "category": "odpornosc_jezykowa",
+   "query": "pokaz kominy w powiecie zambrowskim wyzsze niz 40 m",
+   "status": 200,
+   "rows": 4,
+   "bytes": 1518,
+   "total_s": 1.6248851000018476,
+   "model_s": 1.5568564000022889,
+   "neo4j_s": 0.06401289999848814,
+   "cadastre_s": 0.0,
+   "other_s": 0.004015800001070602
+  },
+  {
+   "id": "L03",
+   "category": "odpornosc_jezykowa",
+   "query": "Chcę zobaczyć wszystkie budynki biurowe w województwie mazowieckim",
+   "status": 200,
+   "rows": 84,
+   "bytes": 49473,
+   "total_s": 1.493318700002419,
+   "model_s": 1.4153168000011647,
+   "neo4j_s": 0.07396779999908176,
+   "cadastre_s": 0.0,
+   "other_s": 0.004034100002172636
+  },
+  {
+   "id": "L04",
+   "category": "odpornosc_jezykowa",
+   "query": "budynki mieszkalne zambrowski",
+   "status": 200,
+   "rows": 1000,
+   "bytes": 150483,
+   "total_s": 1.5932403000006161,
+   "model_s": 1.4883540000009816,
+   "neo4j_s": 0.08967529999790713,
+   "cadastre_s": 0.0,
+   "other_s": 0.01521100000172737
+  },
+  {
+   "id": "L05",
+   "category": "odpornosc_jezykowa",
+   "query": "Interesują mnie obiekty techniczne w powiecie kłodzkim, które mają ponad 60 metrów",
+   "status": 200,
+   "rows": 1,
+   "bytes": 1046,
+   "total_s": 1.4463190999995277,
+   "model_s": 1.3942580000002636,
+   "neo4j_s": 0.04858019999664975,
+   "cadastre_s": 0.0,
+   "other_s": 0.003480900002614362
+  },
+  {
+   "id": "L06",
+   "category": "odpornosc_jezykowa",
+   "query": "Find residential buildings in Zambrowski county",
+   "status": 200,
+   "rows": 1000,
+   "bytes": 465953,
+   "total_s": 1.5852219000007608,
+   "model_s": 1.475012399998377,
+   "neo4j_s": 0.09332129999893368,
+   "cadastre_s": 0.0,
+   "other_s": 0.016888200003450038
+  },
+  {
+   "id": "L07",
+   "category": "odpornosc_jezykowa",
+   "query": "Gdzie są budynki przemysłowe w okolicy drogi S8? (do 500 m)",
+   "status": 200,
+   "rows": 0,
+   "bytes": 63293,
+   "total_s": 2.354490199999418,
+   "model_s": 2.2585274999983085,
+   "neo4j_s": 0.09014050000041607,
+   "cadastre_s": 0.0,
+   "other_s": 0.005822200000693556
+  },
+  {
+   "id": "L08",
+   "category": "odpornosc_jezykowa",
+   "query": "Wyszukaj drogi o nawierzchni gruntowej w powiecie zambrowskim",
+   "status": 200,
+   "rows": 1000,
+   "bytes": 674289,
+   "total_s": 1.719969999998284,
+   "model_s": 1.6182659000005515,
+   "neo4j_s": 0.08625580000079935,
+   "cadastre_s": 0.0,
+   "other_s": 0.015448299996933201
+  },
+  {
+   "id": "L09",
+   "category": "odpornosc_jezykowa",
+   "query": "Budynki mieszkalne powyżej trzech pięter w powiecie zambrowskim",
+   "status": 200,
+   "rows": 146,
+   "bytes": 23061,
+   "total_s": 1.9538665999971272,
+   "model_s": 1.8308413999984623,
+   "neo4j_s": 0.11877980000281241,
+   "cadastre_s": 0.0,
+   "other_s": 0.004245399995852495
+  },
+  {
+   "id": "L10",
+   "category": "odpornosc_jezykowa",
+   "query": "Ile jest kominów w pow. zambrowskim?",
+   "status": 200,
+   "rows": 1,
+   "bytes": 1015,
+   "total_s": 1.5773493999986385,
+   "model_s": 1.5049872000017785,
+   "neo4j_s": 0.06204719999732333,
+   "cadastre_s": 0.0,
+   "other_s": 0.010314999999536667
+  },
+  {
+   "id": "L11",
+   "category": "odpornosc_jezykowa",
+   "query": "dzialka przy ostrowskiej 22 w zambrowie",
+   "status": 200,
+   "rows": 1,
+   "bytes": 1215,
+   "total_s": 1.259484499998507,
+   "model_s": 0.7710067000007257,
+   "neo4j_s": 0.0,
+   "cadastre_s": 0.4848457000007329,
+   "other_s": 0.003632099997048499
+  },
+  {
+   "id": "L12",
+   "category": "odpornosc_jezykowa",
+   "query": "Pokaż budynki w odległości pół kilometra od drogi 63",
+   "status": 200,
+   "rows": 1000,
+   "bytes": 604129,
+   "total_s": 2.014938100001018,
+   "model_s": 1.7704653999971924,
+   "neo4j_s": 0.22615509999741334,
+   "cadastre_s": 0.0,
+   "other_s": 0.01831760000641225
+  }
+ ],
+ "cold_start": [
+  {
+   "model": "llama3.1:8b",
+   "run": 0,
+   "total_s": 5.178567200000543,
+   "load_s": 3.0057294
+  },
+  {
+   "model": "llama3.1:8b",
+   "run": 1,
+   "total_s": 5.212130200001411,
+   "load_s": 3.0397406
+  },
+  {
+   "model": "llama3.1:8b",
+   "run": 2,
+   "total_s": 5.143552699999418,
+   "load_s": 2.9941159
+  },
+  {
+   "model": "qwen3.5:9b",
+   "run": 0,
+   "total_s": 8.282331200000044,
+   "load_s": 6.0097796
+  },
+  {
+   "model": "qwen3.5:9b",
+   "run": 1,
+   "total_s": 7.298750599999039,
+   "load_s": 5.0200922
+  },
+  {
+   "model": "qwen3.5:9b",
+   "run": 2,
+   "total_s": 7.314662299999327,
+   "load_s": 5.0234231
+  }
+ ]
+}

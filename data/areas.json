@@ -1,0 +1,2364 @@
+{
+  "areas": [
+    {
+      "code": "02",
+      "name": "Dolnośląskie",
+      "level": "wojewodztwo"
+    },
+    {
+      "code": "04",
+      "name": "Kujawsko-Pomorskie",
+      "level": "wojewodztwo"
+    },
+    {
+      "code": "06",
+      "name": "Lubelskie",
+      "level": "wojewodztwo"
+    },
+    {
+      "code": "08",
+      "name": "Lubuskie",
+      "level": "wojewodztwo"
+    },
+    {
+      "code": "10",
+      "name": "Łódzkie",
+      "level": "wojewodztwo"
+    },
+    {
+      "code": "12",
+      "name": "Małopolskie",
+      "level": "wojewodztwo"
+    },
+    {
+      "code": "14",
+      "name": "Mazowieckie",
+      "level": "wojewodztwo"
+    },
+    {
+      "code": "16",
+      "name": "Opolskie",
+      "level": "wojewodztwo"
+    },
+    {
+      "code": "18",
+      "name": "Podkarpackie",
+      "level": "wojewodztwo"
+    },
+    {
+      "code": "20",
+      "name": "Podlaskie",
+      "level": "wojewodztwo"
+    },
+    {
+      "code": "22",
+      "name": "Pomorskie",
+      "level": "wojewodztwo"
+    },
+    {
+      "code": "24",
+      "name": "Śląskie",
+      "level": "wojewodztwo"
+    },
+    {
+      "code": "26",
+      "name": "Świętokrzyskie",
+      "level": "wojewodztwo"
+    },
+    {
+      "code": "28",
+      "name": "Warmińsko-Mazurskie",
+      "level": "wojewodztwo"
+    },
+    {
+      "code": "30",
+      "name": "Wielkopolskie",
+      "level": "wojewodztwo"
+    },
+    {
+      "code": "32",
+      "name": "Zachodniopomorskie",
+      "level": "wojewodztwo"
+    },
+    {
+      "code": "0201",
+      "name": "Bolesławiecki",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0202",
+      "name": "Dzierżoniowski",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0203",
+      "name": "Głogowski",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0204",
+      "name": "Górowski",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0205",
+      "name": "Jaworski",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0206",
+      "name": "Karkonoski",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0207",
+      "name": "Kamiennogórski",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0208",
+      "name": "Kłodzki",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0209",
+      "name": "Legnicki",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0210",
+      "name": "Lubański",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0211",
+      "name": "Lubiński",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0212",
+      "name": "Lwówecki",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0213",
+      "name": "Milicki",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0214",
+      "name": "Oleśnicki",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0215",
+      "name": "Oławski",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0216",
+      "name": "Polkowicki",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0217",
+      "name": "Strzeliński",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0218",
+      "name": "Średzki",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0219",
+      "name": "Świdnicki",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0220",
+      "name": "Trzebnicki",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0221",
+      "name": "Wałbrzyski",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0222",
+      "name": "Wołowski",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0223",
+      "name": "Wrocławski",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0224",
+      "name": "Ząbkowicki",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0225",
+      "name": "Zgorzelecki",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0226",
+      "name": "Złotoryjski",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0261",
+      "name": "Jelenia Góra",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0262",
+      "name": "Legnica",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0264",
+      "name": "Wrocław",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0265",
+      "name": "Wałbrzych",
+      "level": "powiat",
+      "parent_code": "02"
+    },
+    {
+      "code": "0401",
+      "name": "Aleksandrowski",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0402",
+      "name": "Brodnicki",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0403",
+      "name": "Bydgoski",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0404",
+      "name": "Chełmiński",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0405",
+      "name": "Golubsko-dobrzyński",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0406",
+      "name": "Grudziądzki",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0407",
+      "name": "Inowrocławski",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0408",
+      "name": "Lipnowski",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0409",
+      "name": "Mogileński",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0410",
+      "name": "Nakielski",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0411",
+      "name": "Radziejowski",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0412",
+      "name": "Rypiński",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0413",
+      "name": "Sępoleński",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0414",
+      "name": "Świecki",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0415",
+      "name": "Toruński",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0416",
+      "name": "Tucholski",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0417",
+      "name": "Wąbrzeski",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0418",
+      "name": "Włocławski",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0419",
+      "name": "Żniński",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0461",
+      "name": "Bydgoszcz",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0462",
+      "name": "Grudziądz",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0463",
+      "name": "Toruń",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0464",
+      "name": "Włocławek",
+      "level": "powiat",
+      "parent_code": "04"
+    },
+    {
+      "code": "0601",
+      "name": "Bialski",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0602",
+      "name": "Biłgorajski",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0603",
+      "name": "Chełmski",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0604",
+      "name": "Hrubieszowski",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0605",
+      "name": "Janowski",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0606",
+      "name": "Krasnostawski",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0607",
+      "name": "Kraśnicki",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0608",
+      "name": "Lubartowski",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0609",
+      "name": "Lubelski",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0610",
+      "name": "Łęczyński",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0611",
+      "name": "Łukowski",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0612",
+      "name": "Opolski",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0613",
+      "name": "Parczewski",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0614",
+      "name": "Puławski",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0615",
+      "name": "Radzyński",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0616",
+      "name": "Rycki",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0617",
+      "name": "Świdnicki",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0618",
+      "name": "Tomaszowski",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0619",
+      "name": "Włodawski",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0620",
+      "name": "Zamojski",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0661",
+      "name": "Biała Podlaska",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0662",
+      "name": "Chełm",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0663",
+      "name": "Lublin",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0664",
+      "name": "Zamość",
+      "level": "powiat",
+      "parent_code": "06"
+    },
+    {
+      "code": "0801",
+      "name": "Gorzowski",
+      "level": "powiat",
+      "parent_code": "08"
+    },
+    {
+      "code": "0802",
+      "name": "Krośnieński",
+      "level": "powiat",
+      "parent_code": "08"
+    },
+    {
+      "code": "0803",
+      "name": "Międzyrzecki",
+      "level": "powiat",
+      "parent_code": "08"
+    },
+    {
+      "code": "0804",
+      "name": "Nowosolski",
+      "level": "powiat",
+      "parent_code": "08"
+    },
+    {
+      "code": "0805",
+      "name": "Słubicki",
+      "level": "powiat",
+      "parent_code": "08"
+    },
+    {
+      "code": "0806",
+      "name": "Strzelecko-drezdenecki",
+      "level": "powiat",
+      "parent_code": "08"
+    },
+    {
+      "code": "0807",
+      "name": "Sulęciński",
+      "level": "powiat",
+      "parent_code": "08"
+    },
+    {
+      "code": "0808",
+      "name": "Świebodziński",
+      "level": "powiat",
+      "parent_code": "08"
+    },
+    {
+      "code": "0809",
+      "name": "Zielonogórski",
+      "level": "powiat",
+      "parent_code": "08"
+    },
+    {
+      "code": "0810",
+      "name": "Żagański",
+      "level": "powiat",
+      "parent_code": "08"
+    },
+    {
+      "code": "0811",
+      "name": "Żarski",
+      "level": "powiat",
+      "parent_code": "08"
+    },
+    {
+      "code": "0812",
+      "name": "Wschowski",
+      "level": "powiat",
+      "parent_code": "08"
+    },
+    {
+      "code": "0861",
+      "name": "Gorzów Wielkopolski",
+      "level": "powiat",
+      "parent_code": "08"
+    },
+    {
+      "code": "0862",
+      "name": "Zielona Góra",
+      "level": "powiat",
+      "parent_code": "08"
+    },
+    {
+      "code": "1001",
+      "name": "Bełchatowski",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1002",
+      "name": "Kutnowski",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1003",
+      "name": "Łaski",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1004",
+      "name": "Łęczycki",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1005",
+      "name": "Łowicki",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1006",
+      "name": "Łódzki wschodni",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1007",
+      "name": "Opoczyński",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1008",
+      "name": "Pabianicki",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1009",
+      "name": "Pajęczański",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1010",
+      "name": "Piotrkowski",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1011",
+      "name": "Poddębicki",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1012",
+      "name": "Radomszczański",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1013",
+      "name": "Rawski",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1014",
+      "name": "Sieradzki",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1015",
+      "name": "Skierniewicki",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1016",
+      "name": "Tomaszowski",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1017",
+      "name": "Wieluński",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1018",
+      "name": "Wieruszowski",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1019",
+      "name": "Zduńskowolski",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1020",
+      "name": "Zgierski",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1021",
+      "name": "Brzeziński",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1061",
+      "name": "Łódź",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1062",
+      "name": "Piotrków Trybunalski",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1063",
+      "name": "Skierniewice",
+      "level": "powiat",
+      "parent_code": "10"
+    },
+    {
+      "code": "1201",
+      "name": "Bocheński",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1202",
+      "name": "Brzeski",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1203",
+      "name": "Chrzanowski",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1204",
+      "name": "Dąbrowski",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1205",
+      "name": "Gorlicki",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1206",
+      "name": "Krakowski",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1207",
+      "name": "Limanowski",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1208",
+      "name": "Miechowski",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1209",
+      "name": "Myślenicki",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1210",
+      "name": "Nowosądecki",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1211",
+      "name": "Nowotarski",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1212",
+      "name": "Olkuski",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1213",
+      "name": "Oświęcimski",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1214",
+      "name": "Proszowicki",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1215",
+      "name": "Suski",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1216",
+      "name": "Tarnowski",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1217",
+      "name": "Tatrzański",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1218",
+      "name": "Wadowicki",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1219",
+      "name": "Wielicki",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1261",
+      "name": "Kraków",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1262",
+      "name": "Nowy Sącz",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1263",
+      "name": "Tarnów",
+      "level": "powiat",
+      "parent_code": "12"
+    },
+    {
+      "code": "1401",
+      "name": "Białobrzeski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1402",
+      "name": "Ciechanowski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1403",
+      "name": "Garwoliński",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1404",
+      "name": "Gostyniński",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1405",
+      "name": "Grodziski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1406",
+      "name": "Grójecki",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1407",
+      "name": "Kozienicki",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1408",
+      "name": "Legionowski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1409",
+      "name": "Lipski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1410",
+      "name": "Łosicki",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1411",
+      "name": "Makowski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1412",
+      "name": "Miński",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1413",
+      "name": "Mławski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1414",
+      "name": "Nowodworski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1415",
+      "name": "Ostrołęcki",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1416",
+      "name": "Ostrowski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1417",
+      "name": "Otwocki",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1418",
+      "name": "Piaseczyński",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1419",
+      "name": "Płocki",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1420",
+      "name": "Płoński",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1421",
+      "name": "Pruszkowski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1422",
+      "name": "Przasnyski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1423",
+      "name": "Przysuski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1424",
+      "name": "Pułtuski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1425",
+      "name": "Radomski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1426",
+      "name": "Siedlecki",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1427",
+      "name": "Sierpecki",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1428",
+      "name": "Sochaczewski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1429",
+      "name": "Sokołowski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1430",
+      "name": "Szydłowiecki",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1432",
+      "name": "Warszawski zachodni",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1433",
+      "name": "Węgrowski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1434",
+      "name": "Wołomiński",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1435",
+      "name": "Wyszkowski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1436",
+      "name": "Zwoleński",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1437",
+      "name": "Żuromiński",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1438",
+      "name": "Żyrardowski",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1461",
+      "name": "Ostrołęka",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1462",
+      "name": "Płock",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1463",
+      "name": "Radom",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1464",
+      "name": "Siedlce",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1465",
+      "name": "Warszawa",
+      "level": "powiat",
+      "parent_code": "14"
+    },
+    {
+      "code": "1601",
+      "name": "Brzeski",
+      "level": "powiat",
+      "parent_code": "16"
+    },
+    {
+      "code": "1602",
+      "name": "Głubczycki",
+      "level": "powiat",
+      "parent_code": "16"
+    },
+    {
+      "code": "1603",
+      "name": "Kędzierzyńsko-kozielski",
+      "level": "powiat",
+      "parent_code": "16"
+    },
+    {
+      "code": "1604",
+      "name": "Kluczborski",
+      "level": "powiat",
+      "parent_code": "16"
+    },
+    {
+      "code": "1605",
+      "name": "Krapkowicki",
+      "level": "powiat",
+      "parent_code": "16"
+    },
+    {
+      "code": "1606",
+      "name": "Namysłowski",
+      "level": "powiat",
+      "parent_code": "16"
+    },
+    {
+      "code": "1607",
+      "name": "Nyski",
+      "level": "powiat",
+      "parent_code": "16"
+    },
+    {
+      "code": "1608",
+      "name": "Oleski",
+      "level": "powiat",
+      "parent_code": "16"
+    },
+    {
+      "code": "1609",
+      "name": "Opolski",
+      "level": "powiat",
+      "parent_code": "16"
+    },
+    {
+      "code": "1610",
+      "name": "Prudnicki",
+      "level": "powiat",
+      "parent_code": "16"
+    },
+    {
+      "code": "1611",
+      "name": "Strzelecki",
+      "level": "powiat",
+      "parent_code": "16"
+    },
+    {
+      "code": "1661",
+      "name": "Opole",
+      "level": "powiat",
+      "parent_code": "16"
+    },
+    {
+      "code": "1801",
+      "name": "Bieszczadzki",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1802",
+      "name": "Brzozowski",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1803",
+      "name": "Dębicki",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1804",
+      "name": "Jarosławski",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1805",
+      "name": "Jasielski",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1806",
+      "name": "Kolbuszowski",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1807",
+      "name": "Krośnieński",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1808",
+      "name": "Leżajski",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1809",
+      "name": "Lubaczowski",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1810",
+      "name": "Łańcucki",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1811",
+      "name": "Mielecki",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1812",
+      "name": "Niżański",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1813",
+      "name": "Przemyski",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1814",
+      "name": "Przeworski",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1815",
+      "name": "Ropczycko-sędziszowski",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1816",
+      "name": "Rzeszowski",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1817",
+      "name": "Sanocki",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1818",
+      "name": "Stalowowolski",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1819",
+      "name": "Strzyżowski",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1820",
+      "name": "Tarnobrzeski",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1821",
+      "name": "Leski",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1861",
+      "name": "Krosno",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1862",
+      "name": "Przemyśl",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1863",
+      "name": "Rzeszów",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "1864",
+      "name": "Tarnobrzeg",
+      "level": "powiat",
+      "parent_code": "18"
+    },
+    {
+      "code": "2001",
+      "name": "Augustowski",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2002",
+      "name": "Białostocki",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2003",
+      "name": "Bielski",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2004",
+      "name": "Grajewski",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2005",
+      "name": "Hajnowski",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2006",
+      "name": "Kolneński",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2007",
+      "name": "Łomżyński",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2008",
+      "name": "Moniecki",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2009",
+      "name": "Sejneński",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2010",
+      "name": "Siemiatycki",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2011",
+      "name": "Sokólski",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2012",
+      "name": "Suwalski",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2013",
+      "name": "Wysokomazowiecki",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2014",
+      "name": "Zambrowski",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2061",
+      "name": "Białystok",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2062",
+      "name": "Łomża",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2063",
+      "name": "Suwałki",
+      "level": "powiat",
+      "parent_code": "20"
+    },
+    {
+      "code": "2201",
+      "name": "Bytowski",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2202",
+      "name": "Chojnicki",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2203",
+      "name": "Człuchowski",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2204",
+      "name": "Gdański",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2205",
+      "name": "Kartuski",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2206",
+      "name": "Kościerski",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2207",
+      "name": "Kwidzyński",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2208",
+      "name": "Lęborski",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2209",
+      "name": "Malborski",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2210",
+      "name": "Nowodworski",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2211",
+      "name": "Pucki",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2212",
+      "name": "Słupski",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2213",
+      "name": "Starogardzki",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2214",
+      "name": "Tczewski",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2215",
+      "name": "Wejherowski",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2216",
+      "name": "Sztumski",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2261",
+      "name": "Gdańsk",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2262",
+      "name": "Gdynia",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2263",
+      "name": "Słupsk",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2264",
+      "name": "Sopot",
+      "level": "powiat",
+      "parent_code": "22"
+    },
+    {
+      "code": "2401",
+      "name": "Będziński",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2402",
+      "name": "Bielski",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2403",
+      "name": "Cieszyński",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2404",
+      "name": "Częstochowski",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2405",
+      "name": "Gliwicki",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2406",
+      "name": "Kłobucki",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2407",
+      "name": "Lubliniecki",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2408",
+      "name": "Mikołowski",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2409",
+      "name": "Myszkowski",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2410",
+      "name": "Pszczyński",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2411",
+      "name": "Raciborski",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2412",
+      "name": "Rybnicki",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2413",
+      "name": "Tarnogórski",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2414",
+      "name": "Bieruńsko-lędziński",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2415",
+      "name": "Wodzisławski",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2416",
+      "name": "Zawierciański",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2417",
+      "name": "Żywiecki",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2461",
+      "name": "Bielsko-Biała",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2462",
+      "name": "Bytom",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2463",
+      "name": "Chorzów",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2464",
+      "name": "Częstochowa",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2465",
+      "name": "Dąbrowa Górnicza",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2466",
+      "name": "Gliwice",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2467",
+      "name": "Jastrzębie-Zdrój",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2468",
+      "name": "Jaworzno",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2469",
+      "name": "Katowice",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2470",
+      "name": "Mysłowice",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2471",
+      "name": "Piekary Śląskie",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2472",
+      "name": "Ruda Śląska",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2473",
+      "name": "Rybnik",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2474",
+      "name": "Siemianowice Śląskie",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2475",
+      "name": "Sosnowiec",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2476",
+      "name": "Świętochłowice",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2477",
+      "name": "Tychy",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2478",
+      "name": "Zabrze",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2479",
+      "name": "Żory",
+      "level": "powiat",
+      "parent_code": "24"
+    },
+    {
+      "code": "2601",
+      "name": "Buski",
+      "level": "powiat",
+      "parent_code": "26"
+    },
+    {
+      "code": "2602",
+      "name": "Jędrzejowski",
+      "level": "powiat",
+      "parent_code": "26"
+    },
+    {
+      "code": "2603",
+      "name": "Kazimierski",
+      "level": "powiat",
+      "parent_code": "26"
+    },
+    {
+      "code": "2604",
+      "name": "Kielecki",
+      "level": "powiat",
+      "parent_code": "26"
+    },
+    {
+      "code": "2605",
+      "name": "Konecki",
+      "level": "powiat",
+      "parent_code": "26"
+    },
+    {
+      "code": "2606",
+      "name": "Opatowski",
+      "level": "powiat",
+      "parent_code": "26"
+    },
+    {
+      "code": "2607",
+      "name": "Ostrowiecki",
+      "level": "powiat",
+      "parent_code": "26"
+    },
+    {
+      "code": "2608",
+      "name": "Pińczowski",
+      "level": "powiat",
+      "parent_code": "26"
+    },
+    {
+      "code": "2609",
+      "name": "Sandomierski",
+      "level": "powiat",
+      "parent_code": "26"
+    },
+    {
+      "code": "2610",
+      "name": "Skarżyski",
+      "level": "powiat",
+      "parent_code": "26"
+    },
+    {
+      "code": "2611",
+      "name": "Starachowicki",
+      "level": "powiat",
+      "parent_code": "26"
+    },
+    {
+      "code": "2612",
+      "name": "Staszowski",
+      "level": "powiat",
+      "parent_code": "26"
+    },
+    {
+      "code": "2613",
+      "name": "Włoszczowski",
+      "level": "powiat",
+      "parent_code": "26"
+    },
+    {
+      "code": "2661",
+      "name": "Kielce",
+      "level": "powiat",
+      "parent_code": "26"
+    },
+    {
+      "code": "2801",
+      "name": "Bartoszycki",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2802",
+      "name": "Braniewski",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2803",
+      "name": "Działdowski",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2804",
+      "name": "Elbląski",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2805",
+      "name": "Ełcki",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2806",
+      "name": "Giżycki",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2807",
+      "name": "Iławski",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2808",
+      "name": "Kętrzyński",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2809",
+      "name": "Lidzbarski",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2810",
+      "name": "Mrągowski",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2811",
+      "name": "Nidzicki",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2812",
+      "name": "Nowomiejski",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2813",
+      "name": "Olecki",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2814",
+      "name": "Olsztyński",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2815",
+      "name": "Ostródzki",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2816",
+      "name": "Piski",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2817",
+      "name": "Szczycieński",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2818",
+      "name": "Gołdapski",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2819",
+      "name": "Węgorzewski",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2861",
+      "name": "Elbląg",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "2862",
+      "name": "Olsztyn",
+      "level": "powiat",
+      "parent_code": "28"
+    },
+    {
+      "code": "3001",
+      "name": "Chodzieski",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3002",
+      "name": "Czarnkowsko-trzcianecki",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3003",
+      "name": "Gnieźnieński",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3004",
+      "name": "Gostyński",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3005",
+      "name": "Grodziski",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3006",
+      "name": "Jarociński",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3007",
+      "name": "Kaliski",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3008",
+      "name": "Kępiński",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3009",
+      "name": "Kolski",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3010",
+      "name": "Koniński",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3011",
+      "name": "Kościański",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3012",
+      "name": "Krotoszyński",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3013",
+      "name": "Leszczyński",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3014",
+      "name": "Międzychodzki",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3015",
+      "name": "Nowotomyski",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3016",
+      "name": "Obornicki",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3017",
+      "name": "Ostrowski",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3018",
+      "name": "Ostrzeszowski",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3019",
+      "name": "Pilski",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3020",
+      "name": "Pleszewski",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3021",
+      "name": "Poznański",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3022",
+      "name": "Rawicki",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3023",
+      "name": "Słupecki",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3024",
+      "name": "Szamotulski",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3025",
+      "name": "Średzki",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3026",
+      "name": "Śremski",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3027",
+      "name": "Turecki",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3028",
+      "name": "Wągrowiecki",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3029",
+      "name": "Wolsztyński",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3030",
+      "name": "Wrzesiński",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3031",
+      "name": "Złotowski",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3061",
+      "name": "Kalisz",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3062",
+      "name": "Konin",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3063",
+      "name": "Leszno",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3064",
+      "name": "Poznań",
+      "level": "powiat",
+      "parent_code": "30"
+    },
+    {
+      "code": "3201",
+      "name": "Białogardzki",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3202",
+      "name": "Choszczeński",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3203",
+      "name": "Drawski",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3204",
+      "name": "Goleniowski",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3205",
+      "name": "Gryficki",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3206",
+      "name": "Gryfiński",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3207",
+      "name": "Kamieński",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3208",
+      "name": "Kołobrzeski",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3209",
+      "name": "Koszaliński",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3210",
+      "name": "Myśliborski",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3211",
+      "name": "Policki",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3212",
+      "name": "Pyrzycki",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3213",
+      "name": "Sławieński",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3214",
+      "name": "Stargardzki",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3215",
+      "name": "Szczecinecki",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3216",
+      "name": "Świdwiński",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3217",
+      "name": "Wałecki",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3218",
+      "name": "Łobeski",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3261",
+      "name": "Koszalin",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3262",
+      "name": "Szczecin",
+      "level": "powiat",
+      "parent_code": "32"
+    },
+    {
+      "code": "3263",
+      "name": "Świnoujście",
+      "level": "powiat",
+      "parent_code": "32"
+    }
+  ]
+}

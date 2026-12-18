@@ -1,0 +1,327 @@
+{
+ "meta": {
+  "model": "qwen3.5:9b",
+  "think": null,
+  "execute": false,
+  "options": {
+   "num_ctx": 12288,
+   "temperature": 0
+  },
+  "repeat": 1,
+  "reconcile": true,
+  "legacy": true,
+  "tag": "legacy",
+  "started": "2026-11-22T17:00:26"
+ },
+ "summary": {
+  "items": 12,
+  "valid_rate": 0.9166666666666666,
+  "plan_accuracy": 0.3333333333333333,
+  "result_accuracy": null,
+  "categories": {
+   "budynki": {
+    "items": 12,
+    "valid_rate": 0.9166666666666666,
+    "plan_accuracy": 0.3333333333333333,
+    "result_accuracy": null
+   }
+  },
+  "components": {
+   "kind": 0.9166666666666666,
+   "target": 1.0,
+   "area": 1.0,
+   "filters": 0.36363636363636365
+  },
+  "latency": {
+   "model_calls": 12,
+   "mean_s": 16.17672549166582,
+   "median_s": 13.616170349998356,
+   "p95_s": 27.73625979999997
+  },
+  "consistency": null
+ },
+ "records": [
+  {
+   "id": "B01",
+   "category": "budynki",
+   "query": "Znajdź budynki mieszkalne w powiecie zambrowskim",
+   "fast_path": false,
+   "raw_response": "{\n  \"object\": \"Building\",\n  \"relation\": \"within\",\n  \"area_name\": \"Zambrowski\",\n  \"area_level\": \"powiat\",\n  \"building_function\": \"budynki mieszkalne\"\n}",
+   "plan": "{\"target\": \"Building\", \"area\": {\"name\": \"Zambrowski\", \"level\": \"powiat\"}, \"filters\": [{\"property\": \"fobud\", \"operator\": \"contains\", \"value\": \"budynki mieszkaln\"}], \"return_fields\": [\"id\", \"fobud\", \"fsbud\", \"pfbud\", \"floors\", \"geometry\", \"lat\", \"lon\"], \"limit\": 1000}",
+   "error": null,
+   "latency_s": 3.8971684999996796,
+   "result_correct": null,
+   "valid": true,
+   "correct": true,
+   "components": {
+    "kind": true,
+    "target": true,
+    "area": true,
+    "filters": true,
+    "near": null,
+    "aggregate": null,
+    "order_by": null
+   },
+   "matched_alternative": 0,
+   "run": 0
+  },
+  {
+   "id": "B02",
+   "category": "budynki",
+   "query": "Pokaż budynki przemysłowe w powiecie piotrkowskim",
+   "fast_path": false,
+   "raw_response": "{\n  \"object\": \"Building\",\n  \"relation\": \"within\",\n  \"area_name\": \"Piotrkowski\",\n  \"area_level\": \"powiat\",\n  \"building_function\": \"budynki przemysłowe\"\n}",
+   "plan": "{\"target\": \"Building\", \"area\": {\"name\": \"Piotrkowski\", \"level\": \"powiat\"}, \"filters\": [{\"property\": \"fobud\", \"operator\": \"contains\", \"value\": \"budynki przemysłow\"}], \"return_fields\": [\"id\", \"fobud\", \"fsbud\", \"pfbud\", \"floors\", \"geometry\", \"lat\", \"lon\"], \"limit\": 1000}",
+   "error": null,
+   "latency_s": 4.394971199999418,
+   "result_correct": null,
+   "valid": true,
+   "correct": true,
+   "components": {
+    "kind": true,
+    "target": true,
+    "area": true,
+    "filters": true,
+    "near": null,
+    "aggregate": null,
+    "order_by": null
+   },
+   "matched_alternative": 0,
+   "run": 0
+  },
+  {
+   "id": "B03",
+   "category": "budynki",
+   "query": "Znajdź budynki biurowe w województwie dolnośląskim",
+   "fast_path": false,
+   "raw_response": "{\n  \"object\": \"Building\",\n  \"relation\": \"within\",\n  \"area_name\": \"Dolnośląskie\",\n  \"area_level\": \"wojewodztwo\",\n  \"building_function\": \"budynki biurowe\"\n}",
+   "plan": "{\"target\": \"Building\", \"area\": {\"name\": \"Dolnośląskie\", \"level\": \"wojewodztwo\"}, \"filters\": [{\"property\": \"fobud\", \"operator\": \"contains\", \"value\": \"budynki biurow\"}], \"return_fields\": [\"id\", \"fobud\", \"fsbud\", \"pfbud\", \"floors\", \"geometry\", \"lat\", \"lon\"], \"limit\": 1000}",
+   "error": null,
+   "latency_s": 4.852343099999416,
+   "result_correct": null,
+   "valid": true,
+   "correct": true,
+   "components": {
+    "kind": true,
+    "target": true,
+    "area": true,
+    "filters": true,
+    "near": null,
+    "aggregate": null,
+    "order_by": null
+   },
+   "matched_alternative": 0,
+   "run": 0
+  },
+  {
+   "id": "B04",
+   "category": "budynki",
+   "query": "Znajdź budynki mające więcej niż 4 kondygnacje w powiecie zambrowskim",
+   "fast_path": false,
+   "raw_response": "{\n  \"object\": \"Building\",\n  \"relation\": \"within\",\n  \"area_name\": \"Zambrowski\",\n  \"area_level\": \"powiat\",\n  \"building_function\": null\n}",
+   "plan": "{\"target\": \"Building\", \"area\": {\"name\": \"Zambrowski\", \"level\": \"powiat\"}, \"filters\": [], \"return_fields\": [\"id\", \"fobud\", \"fsbud\", \"pfbud\", \"floors\", \"geometry\", \"lat\", \"lon\"], \"limit\": 1000}",
+   "error": null,
+   "latency_s": 13.298215099999652,
+   "result_correct": null,
+   "valid": true,
+   "correct": false,
+   "components": {
+    "kind": true,
+    "target": true,
+    "area": true,
+    "filters": false,
+    "near": null,
+    "aggregate": null,
+    "order_by": null
+   },
+   "matched_alternative": 0,
+   "run": 0
+  },
+  {
+   "id": "B05",
+   "category": "budynki",
+   "query": "Znajdź budynki mieszkalne z co najmniej 5 piętrami w województwie mazowieckim",
+   "fast_path": false,
+   "raw_response": "{\n  \"object\": \"Building\",\n  \"relation\": \"within\",\n  \"area_name\": \"Mazowieckie\",\n  \"area_level\": \"wojewodztwo\",\n  \"building_function\": \"budynki mieszkalne\"\n}",
+   "plan": "{\"target\": \"Building\", \"area\": {\"name\": \"Mazowieckie\", \"level\": \"wojewodztwo\"}, \"filters\": [{\"property\": \"fobud\", \"operator\": \"contains\", \"value\": \"budynki mieszkaln\"}], \"return_fields\": [\"id\", \"fobud\", \"fsbud\", \"pfbud\", \"floors\", \"geometry\", \"lat\", \"lon\"], \"limit\": 1000}",
+   "error": null,
+   "latency_s": 58.38154339999892,
+   "result_correct": null,
+   "valid": true,
+   "correct": false,
+   "components": {
+    "kind": true,
+    "target": true,
+    "area": true,
+    "filters": false,
+    "near": null,
+    "aggregate": null,
+    "order_by": null
+   },
+   "matched_alternative": 0,
+   "run": 0
+  },
+  {
+   "id": "B06",
+   "category": "budynki",
+   "query": "Pokaż budynki handlowo-usługowe w powiecie augustowskim",
+   "fast_path": false,
+   "raw_response": "{\n  \"object\": \"Building\",\n  \"relation\": \"within\",\n  \"area_name\": \"Augustowski\",\n  \"area_level\": \"powiat\",\n  \"building_function\": \"budynki handlowo-usługowe\"\n}",
+   "plan": "{\"target\": \"Building\", \"area\": {\"name\": \"Augustowski\", \"level\": \"powiat\"}, \"filters\": [{\"property\": \"fobud\", \"operator\": \"contains\", \"value\": \"budynki handlowo-usługow\"}], \"return_fields\": [\"id\", \"fobud\", \"fsbud\", \"pfbud\", \"floors\", \"geometry\", \"lat\", \"lon\"], \"limit\": 1000}",
+   "error": null,
+   "latency_s": 4.210704699999042,
+   "result_correct": null,
+   "valid": true,
+   "correct": true,
+   "components": {
+    "kind": true,
+    "target": true,
+    "area": true,
+    "filters": true,
+    "near": null,
+    "aggregate": null,
+    "order_by": null
+   },
+   "matched_alternative": 0,
+   "run": 0
+  },
+  {
+   "id": "B07",
+   "category": "budynki",
+   "query": "Znajdź budynki szpitali i opieki zdrowotnej",
+   "fast_path": false,
+   "raw_response": "{\n  \"object\": \"Building\",\n  \"relation\": \"within\",\n  \"area_name\": null,\n  \"area_level\": null,\n  \"building_function\": null\n}",
+   "plan": null,
+   "error": "Legacy answer is not a valid plan",
+   "latency_s": 13.93412559999706,
+   "result_correct": null,
+   "valid": false,
+   "correct": false,
+   "components": {
+    "kind": false
+   },
+   "matched_alternative": 0,
+   "run": 0
+  },
+  {
+   "id": "B08",
+   "category": "budynki",
+   "query": "Znajdź budynki magazynowe w powiecie bolesławieckim",
+   "fast_path": false,
+   "raw_response": "{\n  \"object\": \"Building\",\n  \"relation\": \"within\",\n  \"area_name\": \"Bolesławiecki\",\n  \"area_level\": \"powiat\",\n  \"building_function\": \"budynki przemysłowe\"\n}",
+   "plan": "{\"target\": \"Building\", \"area\": {\"name\": \"Bolesławiecki\", \"level\": \"powiat\"}, \"filters\": [{\"property\": \"fobud\", \"operator\": \"contains\", \"value\": \"budynki przemysłow\"}], \"return_fields\": [\"id\", \"fobud\", \"fsbud\", \"pfbud\", \"floors\", \"geometry\", \"lat\", \"lon\"], \"limit\": 1000}",
+   "error": null,
+   "latency_s": 19.834067399999185,
+   "result_correct": null,
+   "valid": true,
+   "correct": false,
+   "components": {
+    "kind": true,
+    "target": true,
+    "area": true,
+    "filters": false,
+    "near": null,
+    "aggregate": null,
+    "order_by": null
+   },
+   "matched_alternative": 0,
+   "run": 0
+  },
+  {
+   "id": "B09",
+   "category": "budynki",
+   "query": "Znajdź budynki mające nie więcej niż 2 kondygnacje w powiecie kłodzkim",
+   "fast_path": false,
+   "raw_response": "{\n  \"object\": \"Building\",\n  \"relation\": \"within\",\n  \"area_name\": \"Kłodzki\",\n  \"area_level\": \"powiat\",\n  \"building_function\": null\n}",
+   "plan": "{\"target\": \"Building\", \"area\": {\"name\": \"Kłodzki\", \"level\": \"powiat\"}, \"filters\": [], \"return_fields\": [\"id\", \"fobud\", \"fsbud\", \"pfbud\", \"floors\", \"geometry\", \"lat\", \"lon\"], \"limit\": 1000}",
+   "error": null,
+   "latency_s": 15.454010599998583,
+   "result_correct": null,
+   "valid": true,
+   "correct": false,
+   "components": {
+    "kind": true,
+    "target": true,
+    "area": true,
+    "filters": false,
+    "near": null,
+    "aggregate": null,
+    "order_by": null
+   },
+   "matched_alternative": 0,
+   "run": 0
+  },
+  {
+   "id": "B10",
+   "category": "budynki",
+   "query": "Pokaż budynki oświaty w powiecie zambrowskim",
+   "fast_path": false,
+   "raw_response": "{\n  \"object\": \"Building\",\n  \"relation\": \"within\",\n  \"area_name\": \"Zambrowski\",\n  \"area_level\": \"powiat\",\n  \"building_function\": null\n}",
+   "plan": "{\"target\": \"Building\", \"area\": {\"name\": \"Zambrowski\", \"level\": \"powiat\"}, \"filters\": [], \"return_fields\": [\"id\", \"fobud\", \"fsbud\", \"pfbud\", \"floors\", \"geometry\", \"lat\", \"lon\"], \"limit\": 1000}",
+   "error": null,
+   "latency_s": 27.73625979999997,
+   "result_correct": null,
+   "valid": true,
+   "correct": false,
+   "components": {
+    "kind": true,
+    "target": true,
+    "area": true,
+    "filters": false,
+    "near": null,
+    "aggregate": null,
+    "order_by": null
+   },
+   "matched_alternative": 0,
+   "run": 0
+  },
+  {
+   "id": "B11",
+   "category": "budynki",
+   "query": "Znajdź budynki z dokładnie 3 piętrami w powiecie olsztyńskim",
+   "fast_path": false,
+   "raw_response": "{\n  \"object\": \"Building\",\n  \"relation\": \"within\",\n  \"area_name\": \"Olsztyński\",\n  \"area_level\": \"powiat\",\n  \"building_function\": null\n}",
+   "plan": "{\"target\": \"Building\", \"area\": {\"name\": \"Olsztyński\", \"level\": \"powiat\"}, \"filters\": [], \"return_fields\": [\"id\", \"fobud\", \"fsbud\", \"pfbud\", \"floors\", \"geometry\", \"lat\", \"lon\"], \"limit\": 1000}",
+   "error": null,
+   "latency_s": 12.847821600000316,
+   "result_correct": null,
+   "valid": true,
+   "correct": false,
+   "components": {
+    "kind": true,
+    "target": true,
+    "area": true,
+    "filters": false,
+    "near": null,
+    "aggregate": null,
+    "order_by": null
+   },
+   "matched_alternative": 0,
+   "run": 0
+  },
+  {
+   "id": "B12",
+   "category": "budynki",
+   "query": "Znajdź budynki gospodarcze dla rolnictwa w powiecie zambrowskim",
+   "fast_path": false,
+   "raw_response": "{\n  \"object\": \"Building\",\n  \"relation\": \"within\",\n  \"area_name\": \"Zambrowski\",\n  \"area_level\": \"powiat\",\n  \"building_function\": \"budynki przemysłowe\"\n}",
+   "plan": "{\"target\": \"Building\", \"area\": {\"name\": \"Zambrowski\", \"level\": \"powiat\"}, \"filters\": [{\"property\": \"fobud\", \"operator\": \"contains\", \"value\": \"budynki przemysłow\"}], \"return_fields\": [\"id\", \"fobud\", \"fsbud\", \"pfbud\", \"floors\", \"geometry\", \"lat\", \"lon\"], \"limit\": 1000}",
+   "error": null,
+   "latency_s": 15.279474899998604,
+   "result_correct": null,
+   "valid": true,
+   "correct": false,
+   "components": {
+    "kind": true,
+    "target": true,
+    "area": true,
+    "filters": false,
+    "near": null,
+    "aggregate": null,
+    "order_by": null
+   },
+   "matched_alternative": 0,
+   "run": 0
+  }
+ ]
+}

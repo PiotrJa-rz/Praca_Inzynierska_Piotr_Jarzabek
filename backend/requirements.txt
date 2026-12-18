@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+neo4j
+ollama
+pydantic
+geopandas
+shapely
+pyproj
+fiona
+pyogrio
+pyarrow

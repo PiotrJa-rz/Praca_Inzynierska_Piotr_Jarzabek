@@ -1,0 +1,3658 @@
+{
+ "description": "Zestaw poleceń do porównania modeli językowych tłumaczących polecenia na plan zapytania.",
+ "items": [
+  {
+   "id": "B01",
+   "category": "budynki",
+   "query": "Znajdź budynki mieszkalne w powiecie zambrowskim",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "B02",
+   "category": "budynki",
+   "query": "Pokaż budynki przemysłowe w powiecie piotrkowskim",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Piotrkowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "przemysł"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "B03",
+   "category": "budynki",
+   "query": "Znajdź budynki biurowe w województwie dolnośląskim",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Dolnośląskie",
+      "level": "wojewodztwo"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "biur"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "B04",
+   "category": "budynki",
+   "query": "Znajdź budynki mające więcej niż 4 kondygnacje w powiecie zambrowskim",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "floors",
+       "operator": "gt",
+       "value": 4
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "B05",
+   "category": "budynki",
+   "query": "Znajdź budynki mieszkalne z co najmniej 5 piętrami w województwie mazowieckim",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Mazowieckie",
+      "level": "wojewodztwo"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      },
+      {
+       "property": "floors",
+       "operator": "gte",
+       "value": 5
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "B06",
+   "category": "budynki",
+   "query": "Pokaż budynki handlowo-usługowe w powiecie augustowskim",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Augustowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "handl"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "B07",
+   "category": "budynki",
+   "query": "Znajdź budynki szpitali i opieki zdrowotnej",
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "szpital"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    },
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "zdrow"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "B08",
+   "category": "budynki",
+   "query": "Znajdź budynki magazynowe w powiecie bolesławieckim",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Bolesławiecki",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "magazyn"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "B09",
+   "category": "budynki",
+   "query": "Znajdź budynki mające nie więcej niż 2 kondygnacje w powiecie kłodzkim",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Kłodzki",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "floors",
+       "operator": "lte",
+       "value": 2
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "B10",
+   "category": "budynki",
+   "query": "Pokaż budynki oświaty w powiecie zambrowskim",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "oświat"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "B11",
+   "category": "budynki",
+   "query": "Znajdź budynki z dokładnie 3 piętrami w powiecie olsztyńskim",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Olsztyński",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "floors",
+       "operator": "equals",
+       "value": 3
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "B12",
+   "category": "budynki",
+   "query": "Znajdź budynki gospodarcze dla rolnictwa w powiecie zambrowskim",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "rolnictw"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    },
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "gospodar"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "P01",
+   "category": "budowle",
+   "query": "Znajdź kominy w powiecie zambrowskim",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "komin"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "category": "budowle",
+   "query": "Pokaż budowle techniczne w powiecie kłodzkim",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Kłodzki",
+      "level": "powiat"
+     },
+     "filters": [],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "category": "budowle",
+   "query": "Znajdź budowle techniczne wyższe niż 50 metrów",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": null,
+     "filters": [
+      {
+       "property": "WYSOKOSC",
+       "operator": "gt",
+       "value": 50
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "P04",
+   "category": "budowle",
+   "query": "Znajdź wieże widokowe w województwie dolnośląskim",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Dolnośląskie",
+      "level": "wojewodztwo"
+     },
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "widokow"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "P05",
+   "category": "budowle",
+   "query": "Znajdź maszty telekomunikacyjne",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": null,
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "maszt"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    },
+    {
+     "target": "PointObject",
+     "area": null,
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "telekomunik"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "P06",
+   "category": "budowle",
+   "query": "Pokaż wieże przeciwpożarowe",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": null,
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "przeciwpożar"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "P07",
+   "category": "budowle",
+   "query": "Znajdź kominy wyższe niż 40 m w powiecie zambrowskim",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "komin"
+      },
+      {
+       "property": "WYSOKOSC",
+       "operator": "gt",
+       "value": 40
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "P08",
+   "category": "budowle",
+   "query": "Znajdź słupy energetyczne w powiecie oleśnickim",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Oleśnicki",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "słup"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    },
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Oleśnicki",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "energetycz"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "P09",
+   "category": "budowle",
+   "query": "Pokaż budowle techniczne o wysokości co najmniej 100 metrów w województwie dolnośląskim",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Dolnośląskie",
+      "level": "wojewodztwo"
+     },
+     "filters": [
+      {
+       "property": "WYSOKOSC",
+       "operator": "gte",
+       "value": 100
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "P10",
+   "category": "budowle",
+   "query": "Znajdź wieże obserwacyjne w powiecie zambrowskim",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "obserwac"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "P11",
+   "category": "budowle",
+   "query": "Pokaż obiekty techniczne niższe niż 15 m w powiecie strzelińskim",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Strzeliński",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "WYSOKOSC",
+       "operator": "lt",
+       "value": 15
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "P12",
+   "category": "budowle",
+   "query": "Znajdź wieże szybów kopalnianych",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": null,
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "szyb"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    },
+    {
+     "target": "PointObject",
+     "area": null,
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "kopaln"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "R01",
+   "category": "drogi",
+   "query": "Znajdź drogi krajowe w powiecie zambrowskim",
+   "expected": [
+    {
+     "target": "Road",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "KATEGORIAZARZADZANIA",
+       "operator": "contains",
+       "value": "krajow"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "R02",
+   "category": "drogi",
+   "query": "Pokaż drogi wojewódzkie",
+   "expected": [
+    {
+     "target": "Road",
+     "area": null,
+     "filters": [
+      {
+       "property": "KATEGORIAZARZADZANIA",
+       "operator": "contains",
+       "value": "wojewódzk"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "R03",
+   "category": "drogi",
+   "query": "Pokaż wszystkie drogi gruntowe",
+   "expected": [
+    {
+     "target": "Road",
+     "area": null,
+     "filters": [
+      {
+       "property": "MATERIALNAWIERZCHNI",
+       "operator": "contains",
+       "value": "grunt"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "R04",
+   "category": "drogi",
+   "query": "Znajdź drogi asfaltowe w powiecie zambrowskim",
+   "expected": [
+    {
+     "target": "Road",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "MATERIALNAWIERZCHNI",
+       "operator": "contains",
+       "value": "bitum"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "R05",
+   "category": "drogi",
+   "query": "Pokaż drogę S8",
+   "expected": [
+    {
+     "target": "Road",
+     "area": null,
+     "filters": [
+      {
+       "property": "NUMERDROGI",
+       "operator": "token_equals",
+       "value": "S8"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "R06",
+   "category": "drogi",
+   "query": "Znajdź drogę krajową numer 63",
+   "expected": [
+    {
+     "target": "Road",
+     "area": null,
+     "filters": [
+      {
+       "property": "KATEGORIAZARZADZANIA",
+       "operator": "contains",
+       "value": "krajow"
+      },
+      {
+       "property": "NUMERDROGI",
+       "operator": "token_equals",
+       "value": "63"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    },
+    {
+     "target": "Road",
+     "area": null,
+     "filters": [
+      {
+       "property": "NUMERDROGI",
+       "operator": "token_equals",
+       "value": "63"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "R07",
+   "category": "drogi",
+   "query": "Znajdź drogi ekspresowe",
+   "expected": [
+    {
+     "target": "Road",
+     "area": null,
+     "filters": [
+      {
+       "property": "KLASADROGI",
+       "operator": "contains",
+       "value": "ekspres"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "R08",
+   "category": "drogi",
+   "query": "Pokaż drogi powiatowe o nawierzchni żwirowej",
+   "expected": [
+    {
+     "target": "Road",
+     "area": null,
+     "filters": [
+      {
+       "property": "KATEGORIAZARZADZANIA",
+       "operator": "contains",
+       "value": "powiatow"
+      },
+      {
+       "property": "MATERIALNAWIERZCHNI",
+       "operator": "contains",
+       "value": "żwir"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "R09",
+   "category": "drogi",
+   "query": "Znajdź drogi gminne w powiecie zambrowskim",
+   "expected": [
+    {
+     "target": "Road",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "KATEGORIAZARZADZANIA",
+       "operator": "contains",
+       "value": "gminn"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "R10",
+   "category": "drogi",
+   "query": "Pokaż drogę wojewódzką 679",
+   "expected": [
+    {
+     "target": "Road",
+     "area": null,
+     "filters": [
+      {
+       "property": "KATEGORIAZARZADZANIA",
+       "operator": "contains",
+       "value": "wojewódzk"
+      },
+      {
+       "property": "NUMERDROGI",
+       "operator": "token_equals",
+       "value": "679"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    },
+    {
+     "target": "Road",
+     "area": null,
+     "filters": [
+      {
+       "property": "NUMERDROGI",
+       "operator": "token_equals",
+       "value": "679"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "R11",
+   "category": "drogi",
+   "query": "Znajdź drogi wewnętrzne w powiecie zambrowskim",
+   "expected": [
+    {
+     "target": "Road",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "KATEGORIAZARZADZANIA",
+       "operator": "contains",
+       "value": "wewnętrzn"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "R12",
+   "category": "drogi",
+   "query": "Pokaż drogę 1993B",
+   "expected": [
+    {
+     "target": "Road",
+     "area": null,
+     "filters": [
+      {
+       "property": "NUMERDROGI",
+       "operator": "token_equals",
+       "value": "1993B"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "R13",
+   "category": "drogi",
+   "query": "Znajdź drogi główne o nawierzchni bitumicznej",
+   "expected": [
+    {
+     "target": "Road",
+     "area": null,
+     "filters": [
+      {
+       "property": "KLASADROGI",
+       "operator": "contains",
+       "value": "główn"
+      },
+      {
+       "property": "MATERIALNAWIERZCHNI",
+       "operator": "contains",
+       "value": "bitum"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "N01",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki w odległości 200 m od drogi S8",
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "S8"
+       }
+      ],
+      "distance_m": 200
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "N02",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź kominy do 1 km od drogi 63",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": null,
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "komin"
+      }
+     ],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "63"
+       }
+      ],
+      "distance_m": 1000
+     },
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "N03",
+   "category": "odleglosc_od_drogi",
+   "query": "Pokaż budynki mieszkalne w odległości 50 metrów od drogi krajowej 63",
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      }
+     ],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "KATEGORIAZARZADZANIA",
+        "operator": "contains",
+        "value": "krajow"
+       },
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "63"
+       }
+      ],
+      "distance_m": 50
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    },
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      }
+     ],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "63"
+       }
+      ],
+      "distance_m": 50
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "N04",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budowle techniczne w promieniu 2 km od drogi ekspresowej",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "KLASADROGI",
+        "operator": "contains",
+        "value": "ekspres"
+       }
+      ],
+      "distance_m": 2000
+     },
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "N05",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki przy drodze 66",
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "66"
+       }
+      ],
+      "distance_m": 100
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "N06",
+   "category": "odleglosc_od_drogi",
+   "query": "Pokaż budynki przemysłowe w pobliżu drogi S8",
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "przemysł"
+      }
+     ],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "S8"
+       }
+      ],
+      "distance_m": 100
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "N07",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki w odległości 1,5 km od drogi wojewódzkiej 679",
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "KATEGORIAZARZADZANIA",
+        "operator": "contains",
+        "value": "wojewódzk"
+       },
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "679"
+       }
+      ],
+      "distance_m": 1500
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    },
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "679"
+       }
+      ],
+      "distance_m": 1500
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "N08",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budowle techniczne wyższe niż 30 m w odległości 3 km od drogi S8",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": null,
+     "filters": [
+      {
+       "property": "WYSOKOSC",
+       "operator": "gt",
+       "value": 30
+      }
+     ],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "S8"
+       }
+      ],
+      "distance_m": 3000
+     },
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "N09",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki z więcej niż 2 kondygnacjami w odległości 300 m od drogi 63 w powiecie zambrowskim",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "floors",
+       "operator": "gt",
+       "value": 2
+      }
+     ],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "63"
+       }
+      ],
+      "distance_m": 300
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "N10",
+   "category": "odleglosc_od_drogi",
+   "query": "Pokaż kominy w pobliżu dróg gruntowych",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": null,
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "komin"
+      }
+     ],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "MATERIALNAWIERZCHNI",
+        "operator": "contains",
+        "value": "grunt"
+       }
+      ],
+      "distance_m": 100
+     },
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "N11",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki do 250 m od drogi powiatowej 2025B",
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "KATEGORIAZARZADZANIA",
+        "operator": "contains",
+        "value": "powiatow"
+       },
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "2025B"
+       }
+      ],
+      "distance_m": 250
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    },
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "2025B"
+       }
+      ],
+      "distance_m": 250
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "N12",
+   "category": "odleglosc_od_drogi",
+   "query": "Znajdź budynki handlowo-usługowe w odległości 500 m od drogi krajowej",
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "handl"
+      }
+     ],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "KATEGORIAZARZADZANIA",
+        "operator": "contains",
+        "value": "krajow"
+       }
+      ],
+      "distance_m": 500
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "A01",
+   "category": "ulice_adresy",
+   "query": "Znajdź ulicę Ostrowską w Zambrowie",
+   "expected": [
+    {
+     "target": "Street",
+     "area": null,
+     "filters": [
+      {
+       "property": "name",
+       "operator": "contains",
+       "value": "Ostrowsk"
+      },
+      {
+       "property": "locality",
+       "operator": "contains",
+       "value": "Zambrow"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "name",
+      "locality",
+      "geometry",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "A02",
+   "category": "ulice_adresy",
+   "query": "Pokaż adres Białostocka 49 w Zambrowie",
+   "expected": [
+    {
+     "target": "Address",
+     "area": null,
+     "filters": [
+      {
+       "property": "street",
+       "operator": "contains",
+       "value": "Białostock"
+      },
+      {
+       "property": "number",
+       "operator": "token_equals",
+       "value": "49"
+      },
+      {
+       "property": "locality",
+       "operator": "contains",
+       "value": "Zambrow"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "label",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "A03",
+   "category": "ulice_adresy",
+   "query": "Znajdź budynki przy ulicy Kościelnej w Zambrowie",
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Street",
+      "filters": [
+       {
+        "property": "name",
+        "operator": "contains",
+        "value": "Kościeln"
+       },
+       {
+        "property": "locality",
+        "operator": "contains",
+        "value": "Zambrow"
+       }
+      ],
+      "distance_m": 30
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "A04",
+   "category": "ulice_adresy",
+   "query": "Znajdź budynki w odległości 100 m od ulicy Mazowieckiej w Zambrowie",
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Street",
+      "filters": [
+       {
+        "property": "name",
+        "operator": "contains",
+        "value": "Mazowieck"
+       },
+       {
+        "property": "locality",
+        "operator": "contains",
+        "value": "Zambrow"
+       }
+      ],
+      "distance_m": 100
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "A05",
+   "category": "ulice_adresy",
+   "query": "Znajdź budynki w odległości 200 m od adresu Ostrowska 22 w Zambrowie",
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Address",
+      "filters": [
+       {
+        "property": "street",
+        "operator": "contains",
+        "value": "Ostrowsk"
+       },
+       {
+        "property": "number",
+        "operator": "token_equals",
+        "value": "22"
+       },
+       {
+        "property": "locality",
+        "operator": "contains",
+        "value": "Zambrow"
+       }
+      ],
+      "distance_m": 200
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "A06",
+   "category": "ulice_adresy",
+   "query": "Pokaż ulice w miejscowości Rutki-Kossaki",
+   "expected": [
+    {
+     "target": "Street",
+     "area": null,
+     "filters": [
+      {
+       "property": "locality",
+       "operator": "contains",
+       "value": "Rutki"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "name",
+      "locality",
+      "geometry",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "A07",
+   "category": "ulice_adresy",
+   "query": "Znajdź budynki mieszkalne przy ulicy Sadowej w Zambrowie",
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      }
+     ],
+     "near": {
+      "target": "Street",
+      "filters": [
+       {
+        "property": "name",
+        "operator": "contains",
+        "value": "Sadow"
+       },
+       {
+        "property": "locality",
+        "operator": "contains",
+        "value": "Zambrow"
+       }
+      ],
+      "distance_m": 30
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "A08",
+   "category": "ulice_adresy",
+   "query": "Znajdź kominy w odległości 500 m od ulicy Elektrycznej w Zambrowie",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": null,
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "komin"
+      }
+     ],
+     "near": {
+      "target": "Street",
+      "filters": [
+       {
+        "property": "name",
+        "operator": "contains",
+        "value": "Elektryczn"
+       },
+       {
+        "property": "locality",
+        "operator": "contains",
+        "value": "Zambrow"
+       }
+      ],
+      "distance_m": 500
+     },
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "A09",
+   "category": "ulice_adresy",
+   "query": "Pokaż ulicę Henryka Sienkiewicza w Zambrowie",
+   "expected": [
+    {
+     "target": "Street",
+     "area": null,
+     "filters": [
+      {
+       "property": "name",
+       "operator": "contains",
+       "value": "Sienkiewicz"
+      },
+      {
+       "property": "locality",
+       "operator": "contains",
+       "value": "Zambrow"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "name",
+      "locality",
+      "geometry",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "A10",
+   "category": "ulice_adresy",
+   "query": "Znajdź ulice w Szumowie",
+   "expected": [
+    {
+     "target": "Street",
+     "area": null,
+     "filters": [
+      {
+       "property": "locality",
+       "operator": "contains",
+       "value": "Szumow"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "name",
+      "locality",
+      "geometry",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "A11",
+   "category": "ulice_adresy",
+   "query": "Pokaż budynki przy ulicy Targowej",
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Street",
+      "filters": [
+       {
+        "property": "name",
+        "operator": "contains",
+        "value": "Targow"
+       }
+      ],
+      "distance_m": 30
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "A12",
+   "category": "ulice_adresy",
+   "query": "Znajdź adres Białostocka 26 w Zambrowie",
+   "expected": [
+    {
+     "target": "Address",
+     "area": null,
+     "filters": [
+      {
+       "property": "street",
+       "operator": "contains",
+       "value": "Białostock"
+      },
+      {
+       "property": "number",
+       "operator": "token_equals",
+       "value": "26"
+      },
+      {
+       "property": "locality",
+       "operator": "contains",
+       "value": "Zambrow"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "label",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "D01",
+   "category": "dzialki",
+   "query": "Znajdź działkę przy ulicy Ostrowskiej 22 w Zambrowie",
+   "expected": [
+    {
+     "target": "Parcel",
+     "address": {
+      "locality": "Zambrów",
+      "street": "Ostrowska",
+      "number": "22"
+     }
+    }
+   ]
+  },
+  {
+   "id": "D02",
+   "category": "dzialki",
+   "query": "Pokaż działkę 618 w obrębie Zambrów",
+   "expected": [
+    {
+     "target": "Parcel",
+     "parcel": {
+      "number": "618",
+      "region": "Zambrów"
+     }
+    }
+   ]
+  },
+  {
+   "id": "D03",
+   "category": "dzialki",
+   "query": "Znajdź działkę 022602_1.0003.59",
+   "expected": [
+    {
+     "target": "Parcel",
+     "parcel": {
+      "id": "022602_1.0003.59"
+     }
+    }
+   ],
+   "note": "szybka ścieżka bez modelu"
+  },
+  {
+   "id": "D04",
+   "category": "dzialki",
+   "query": "Co stoi na działce 201401_1.0001.1270/6?",
+   "expected": [
+    {
+     "target": "Parcel",
+     "parcel": {
+      "id": "201401_1.0001.1270/6"
+     },
+     "contents": true
+    }
+   ],
+   "note": "szybka ścieżka bez modelu"
+  },
+  {
+   "id": "D05",
+   "category": "dzialki",
+   "query": "Jaki budynek jest pod adresem Białostocka 49 w Zambrowie?",
+   "expected": [
+    {
+     "target": "CadastralBuilding",
+     "address": {
+      "locality": "Zambrów",
+      "street": "Białostocka",
+      "number": "49"
+     }
+    }
+   ]
+  },
+  {
+   "id": "D06",
+   "category": "dzialki",
+   "query": "Pokaż działkę pod adresem Marszałkowska 10 w Warszawie",
+   "expected": [
+    {
+     "target": "Parcel",
+     "address": {
+      "locality": "Warszawa",
+      "street": "Marszałkowska",
+      "number": "10"
+     }
+    }
+   ]
+  },
+  {
+   "id": "D07",
+   "category": "dzialki",
+   "query": "Co jest na działce przy Kościelnej 5 w Zambrowie?",
+   "expected": [
+    {
+     "target": "Parcel",
+     "address": {
+      "locality": "Zambrów",
+      "street": "Kościelna",
+      "number": "5"
+     },
+     "contents": true
+    }
+   ]
+  },
+  {
+   "id": "D08",
+   "category": "dzialki",
+   "query": "Pokaż działkę numer 1270/6 w Zambrowie",
+   "expected": [
+    {
+     "target": "Parcel",
+     "parcel": {
+      "number": "1270/6",
+      "locality": "Zambrów"
+     }
+    }
+   ]
+  },
+  {
+   "id": "D09",
+   "category": "dzialki",
+   "query": "Jakie obiekty są na działce 1270/6 w obrębie Zambrów?",
+   "expected": [
+    {
+     "target": "Parcel",
+     "parcel": {
+      "number": "1270/6",
+      "region": "Zambrów"
+     },
+     "contents": true
+    }
+   ]
+  },
+  {
+   "id": "D10",
+   "category": "dzialki",
+   "query": "Pokaż budynek z ewidencji pod adresem Ostrowska 5, Zambrów",
+   "expected": [
+    {
+     "target": "CadastralBuilding",
+     "address": {
+      "locality": "Zambrów",
+      "street": "Ostrowska",
+      "number": "5"
+     }
+    }
+   ]
+  },
+  {
+   "id": "D11",
+   "category": "dzialki",
+   "query": "Znajdź działkę numer 120 w miejscowości Kołaki Kościelne",
+   "expected": [
+    {
+     "target": "Parcel",
+     "parcel": {
+      "number": "120",
+      "locality": "Kołaki Kościelne"
+     }
+    }
+   ]
+  },
+  {
+   "id": "D12",
+   "category": "dzialki",
+   "query": "Pokaż działkę 15/2 w obrębie Szumowo",
+   "expected": [
+    {
+     "target": "Parcel",
+     "parcel": {
+      "number": "15/2",
+      "region": "Szumowo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "category": "statystyki",
+   "query": "Ile jest budynków mieszkalnych w powiecie zambrowskim?",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      }
+     ],
+     "aggregate": {
+      "function": "count"
+     },
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "category": "statystyki",
+   "query": "Ile kominów jest w każdym powiecie województwa dolnośląskiego?",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Dolnośląskie",
+      "level": "wojewodztwo"
+     },
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "komin"
+      }
+     ],
+     "aggregate": {
+      "function": "count",
+      "group_by": {
+       "area_level": "powiat"
+      }
+     },
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "category": "statystyki",
+   "query": "Policz budowle techniczne według rodzaju w powiecie kłodzkim",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Kłodzki",
+      "level": "powiat"
+     },
+     "filters": [],
+     "aggregate": {
+      "function": "count",
+      "group_by": {
+       "property": "RODZAJ"
+      }
+     },
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "category": "statystyki",
+   "query": "Jaka jest średnia wysokość kominów w powiecie zambrowskim?",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "komin"
+      }
+     ],
+     "aggregate": {
+      "function": "avg",
+      "property": "WYSOKOSC"
+     },
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "category": "statystyki",
+   "query": "Jaka jest maksymalna liczba kondygnacji budynków w powiecie zambrowskim?",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [],
+     "aggregate": {
+      "function": "max",
+      "property": "floors"
+     },
+     "limit": 1000
+    },
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "order_by": {
+      "property": "floors",
+      "direction": "desc"
+     },
+     "limit": 1
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "category": "statystyki",
+   "query": "Pokaż 5 najwyższych kominów w województwie dolnośląskim",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Dolnośląskie",
+      "level": "wojewodztwo"
+     },
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "komin"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "order_by": {
+      "property": "WYSOKOSC",
+      "direction": "desc"
+     },
+     "limit": 5
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "category": "statystyki",
+   "query": "Jaki jest najniższy obiekt techniczny w powiecie zambrowskim?",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "order_by": {
+      "property": "WYSOKOSC",
+      "direction": "asc"
+     },
+     "limit": 1
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "category": "statystyki",
+   "query": "Ile jest dróg krajowych w powiecie zambrowskim?",
+   "expected": [
+    {
+     "target": "Road",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "KATEGORIAZARZADZANIA",
+       "operator": "contains",
+       "value": "krajow"
+      }
+     ],
+     "aggregate": {
+      "function": "count"
+     },
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "category": "statystyki",
+   "query": "Ile dróg jest w powiecie zambrowskim według kategorii zarządzania?",
+   "expected": [
+    {
+     "target": "Road",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [],
+     "aggregate": {
+      "function": "count",
+      "group_by": {
+       "property": "KATEGORIAZARZADZANIA"
+      }
+     },
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "category": "statystyki",
+   "query": "Ile budynków jest w każdym województwie?",
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [],
+     "aggregate": {
+      "function": "count",
+      "group_by": {
+       "area_level": "wojewodztwo"
+      }
+     },
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "category": "statystyki",
+   "query": "Ile budynków ma więcej niż 3 kondygnacje w powiecie zambrowskim?",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "floors",
+       "operator": "gt",
+       "value": 3
+      }
+     ],
+     "aggregate": {
+      "function": "count"
+     },
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "category": "statystyki",
+   "query": "Pokaż 10 budynków z największą liczbą kondygnacji w powiecie zambrowskim",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "order_by": {
+      "property": "floors",
+      "direction": "desc"
+     },
+     "limit": 10
+    }
+   ]
+  },
+  {
+   "id": "K01",
+   "category": "kontynuacja",
+   "query": "a teraz tylko mieszkalne",
+   "context": {
+    "query": "Znajdź budynki przy ulicy Lipowej w Zambrowie",
+    "plan": {
+     "target": "Building",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Street",
+      "filters": [
+       {
+        "property": "name",
+        "operator": "contains",
+        "value": "Lipow"
+       },
+       {
+        "property": "locality",
+        "operator": "contains",
+        "value": "Zambrow"
+       }
+      ],
+      "distance_m": 30
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   },
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      }
+     ],
+     "near": {
+      "target": "Street",
+      "filters": [
+       {
+        "property": "name",
+        "operator": "contains",
+        "value": "Lipow"
+       },
+       {
+        "property": "locality",
+        "operator": "contains",
+        "value": "Zambrow"
+       }
+      ],
+      "distance_m": 30
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "K02",
+   "category": "kontynuacja",
+   "query": "zwiększ do 100 m",
+   "context": {
+    "query": "Znajdź budynki przy ulicy Lipowej w Zambrowie",
+    "plan": {
+     "target": "Building",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Street",
+      "filters": [
+       {
+        "property": "name",
+        "operator": "contains",
+        "value": "Lipow"
+       },
+       {
+        "property": "locality",
+        "operator": "contains",
+        "value": "Zambrow"
+       }
+      ],
+      "distance_m": 30
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   },
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Street",
+      "filters": [
+       {
+        "property": "name",
+        "operator": "contains",
+        "value": "Lipow"
+       },
+       {
+        "property": "locality",
+        "operator": "contains",
+        "value": "Zambrow"
+       }
+      ],
+      "distance_m": 100
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "K03",
+   "category": "kontynuacja",
+   "query": "a wyższe niż 30 m?",
+   "context": {
+    "query": "Znajdź kominy w powiecie zambrowskim",
+    "plan": {
+     "target": "PointObject",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "komin"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   },
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "komin"
+      },
+      {
+       "property": "WYSOKOSC",
+       "operator": "gt",
+       "value": 30
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "K04",
+   "category": "kontynuacja",
+   "query": "a w powiecie kłodzkim?",
+   "context": {
+    "query": "Znajdź kominy w powiecie zambrowskim",
+    "plan": {
+     "target": "PointObject",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "komin"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   },
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Kłodzki",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "komin"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "K05",
+   "category": "kontynuacja",
+   "query": "a do 2 km?",
+   "context": {
+    "query": "Znajdź budowle techniczne w odległości 500 m od drogi 63",
+    "plan": {
+     "target": "PointObject",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "63"
+       }
+      ],
+      "distance_m": 500
+     },
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   },
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "63"
+       }
+      ],
+      "distance_m": 2000
+     },
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "K06",
+   "category": "kontynuacja",
+   "query": "tylko kominy",
+   "context": {
+    "query": "Znajdź budowle techniczne w odległości 500 m od drogi 63",
+    "plan": {
+     "target": "PointObject",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "63"
+       }
+      ],
+      "distance_m": 500
+     },
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   },
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": null,
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "komin"
+      }
+     ],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "63"
+       }
+      ],
+      "distance_m": 500
+     },
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "K07",
+   "category": "kontynuacja",
+   "query": "a w powiecie augustowskim?",
+   "context": {
+    "query": "Ile jest budynków mieszkalnych w powiecie zambrowskim?",
+    "plan": {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      }
+     ],
+     "aggregate": {
+      "function": "count"
+     },
+     "limit": 1000
+    }
+   },
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Augustowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      }
+     ],
+     "aggregate": {
+      "function": "count"
+     },
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "K08",
+   "category": "kontynuacja",
+   "query": "a teraz gminne",
+   "context": {
+    "query": "Znajdź drogi krajowe w powiecie zambrowskim",
+    "plan": {
+     "target": "Road",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "KATEGORIAZARZADZANIA",
+       "operator": "contains",
+       "value": "krajow"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   },
+   "expected": [
+    {
+     "target": "Road",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "KATEGORIAZARZADZANIA",
+       "operator": "contains",
+       "value": "gminn"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "K09",
+   "category": "kontynuacja",
+   "query": "a ile ich jest?",
+   "context": {
+    "query": "Znajdź budynki mieszkalne w powiecie zambrowskim",
+    "plan": {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   },
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      }
+     ],
+     "aggregate": {
+      "function": "count"
+     },
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "K10",
+   "category": "kontynuacja",
+   "query": "Znajdź drogę S8",
+   "context": {
+    "query": "Znajdź kominy w powiecie zambrowskim",
+    "plan": {
+     "target": "PointObject",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "komin"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   },
+   "expected": [
+    {
+     "target": "Road",
+     "area": null,
+     "filters": [
+      {
+       "property": "NUMERDROGI",
+       "operator": "token_equals",
+       "value": "S8"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    },
+    {
+     "target": "Road",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "NUMERDROGI",
+       "operator": "token_equals",
+       "value": "S8"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ],
+   "note": "nowe, samodzielne pytanie — poprzedni plan trzeba pominąć"
+  },
+  {
+   "id": "K11",
+   "category": "kontynuacja",
+   "query": "a bez warunku pięter",
+   "context": {
+    "query": "Znajdź budynki mieszkalne z więcej niż 2 piętrami w powiecie zambrowskim",
+    "plan": {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      },
+      {
+       "property": "floors",
+       "operator": "gt",
+       "value": 2
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   },
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "L01",
+   "category": "odpornosc_jezykowa",
+   "query": "znajdz budynki mieszkalne w powiecie zambrowskim",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ],
+   "note": "bez polskich znaków"
+  },
+  {
+   "id": "L02",
+   "category": "odpornosc_jezykowa",
+   "query": "pokaz kominy w powiecie zambrowskim wyzsze niz 40 m",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "komin"
+      },
+      {
+       "property": "WYSOKOSC",
+       "operator": "gt",
+       "value": 40
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ],
+   "note": "bez polskich znaków, szyk"
+  },
+  {
+   "id": "L03",
+   "category": "odpornosc_jezykowa",
+   "query": "Chcę zobaczyć wszystkie budynki biurowe w województwie mazowieckim",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Mazowieckie",
+      "level": "wojewodztwo"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "biur"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "category": "odpornosc_jezykowa",
+   "query": "budynki mieszkalne zambrowski",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ],
+   "note": "styl telegraficzny"
+  },
+  {
+   "id": "L05",
+   "category": "odpornosc_jezykowa",
+   "query": "Interesują mnie obiekty techniczne w powiecie kłodzkim, które mają ponad 60 metrów",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Kłodzki",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "WYSOKOSC",
+       "operator": "gt",
+       "value": 60
+      }
+     ],
+     "return_fields": [
+      "id",
+      "RODZAJ",
+      "WYSOKOSC",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "category": "odpornosc_jezykowa",
+   "query": "Find residential buildings in Zambrowski county",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ],
+   "note": "po angielsku"
+  },
+  {
+   "id": "L07",
+   "category": "odpornosc_jezykowa",
+   "query": "Gdzie są budynki przemysłowe w okolicy drogi S8? (do 500 m)",
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "przemysł"
+      }
+     ],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "S8"
+       }
+      ],
+      "distance_m": 500
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "category": "odpornosc_jezykowa",
+   "query": "Wyszukaj drogi o nawierzchni gruntowej w powiecie zambrowskim",
+   "expected": [
+    {
+     "target": "Road",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "MATERIALNAWIERZCHNI",
+       "operator": "contains",
+       "value": "grunt"
+      }
+     ],
+     "return_fields": [
+      "id",
+      "geometry",
+      "NUMERDROGI",
+      "KATEGORIAZARZADZANIA",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "category": "odpornosc_jezykowa",
+   "query": "Budynki mieszkalne powyżej trzech pięter w powiecie zambrowskim",
+   "expected": [
+    {
+     "target": "Building",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "fobud",
+       "operator": "contains",
+       "value": "mieszkal"
+      },
+      {
+       "property": "floors",
+       "operator": "gt",
+       "value": 3
+      }
+     ],
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ],
+   "note": "liczba słownie"
+  },
+  {
+   "id": "L10",
+   "category": "odpornosc_jezykowa",
+   "query": "Ile jest kominów w pow. zambrowskim?",
+   "expected": [
+    {
+     "target": "PointObject",
+     "area": {
+      "name": "Zambrowski",
+      "level": "powiat"
+     },
+     "filters": [
+      {
+       "property": "RODZAJ",
+       "operator": "contains",
+       "value": "komin"
+      }
+     ],
+     "aggregate": {
+      "function": "count"
+     },
+     "limit": 1000
+    }
+   ],
+   "note": "skrót „pow.”"
+  },
+  {
+   "id": "L11",
+   "category": "odpornosc_jezykowa",
+   "query": "dzialka przy ostrowskiej 22 w zambrowie",
+   "expected": [
+    {
+     "target": "Parcel",
+     "address": {
+      "locality": "Zambrów",
+      "street": "Ostrowska",
+      "number": "22"
+     }
+    }
+   ],
+   "note": "bez polskich znaków i wielkich liter"
+  },
+  {
+   "id": "L12",
+   "category": "odpornosc_jezykowa",
+   "query": "Pokaż budynki w odległości pół kilometra od drogi 63",
+   "expected": [
+    {
+     "target": "Building",
+     "area": null,
+     "filters": [],
+     "near": {
+      "target": "Road",
+      "filters": [
+       {
+        "property": "NUMERDROGI",
+        "operator": "token_equals",
+        "value": "63"
+       }
+      ],
+      "distance_m": 500
+     },
+     "return_fields": [
+      "id",
+      "fobud",
+      "floors",
+      "lat",
+      "lon"
+     ],
+     "limit": 1000
+    }
+   ],
+   "note": "odległość słownie"
+  }
+ ]
+}
